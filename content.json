@@ -1,0 +1,11002 @@
+{
+ "version": 9,
+ "worlds": [
+  {
+   "id": "academy",
+   "name": "Academia Arcana (tutorial)",
+   "theme": "cave"
+  },
+  {
+   "id": "cave",
+   "name": "Caverna Elemental",
+   "theme": "cave"
+  },
+  {
+   "id": "forest",
+   "name": "Floresta Sombria",
+   "theme": "forest"
+  },
+  {
+   "id": "crypt",
+   "name": "Cripta Esquecida",
+   "theme": "crypt"
+  },
+  {
+   "id": "road",
+   "name": "Estrada dos Bandidos",
+   "theme": "road"
+  },
+  {
+   "id": "volcano",
+   "name": "Vulcão Rubro",
+   "theme": "volcano"
+  },
+  {
+   "id": "castle",
+   "name": "Castelo Carmesim",
+   "theme": "castle"
+  },
+  {
+   "id": "peak",
+   "name": "Pico dos Dragões",
+   "theme": "peak"
+  },
+  {
+   "id": "workshop",
+   "name": "Oficina Rúnica",
+   "theme": "workshop"
+  },
+  {
+   "id": "swamp",
+   "name": "Pântano Venenoso",
+   "theme": "swamp"
+  },
+  {
+   "id": "desert",
+   "name": "Deserto Escaldante",
+   "theme": "desert"
+  },
+  {
+   "id": "coast",
+   "name": "Costa dos Naufrágios",
+   "theme": "coast"
+  },
+  {
+   "id": "super_cave",
+   "name": "Super Caverna Elemental",
+   "theme": "cave",
+   "base": "cave",
+   "super": true
+  },
+  {
+   "id": "super_forest",
+   "name": "Super Floresta Sombria",
+   "theme": "forest",
+   "base": "forest",
+   "super": true
+  },
+  {
+   "id": "super_crypt",
+   "name": "Super Cripta Esquecida",
+   "theme": "crypt",
+   "base": "crypt",
+   "super": true
+  },
+  {
+   "id": "super_road",
+   "name": "Super Estrada dos Bandidos",
+   "theme": "road",
+   "base": "road",
+   "super": true
+  },
+  {
+   "id": "super_volcano",
+   "name": "Super Vulcão Rubro",
+   "theme": "volcano",
+   "base": "volcano",
+   "super": true
+  },
+  {
+   "id": "super_castle",
+   "name": "Super Castelo Carmesim",
+   "theme": "castle",
+   "base": "castle",
+   "super": true
+  },
+  {
+   "id": "super_peak",
+   "name": "Super Pico dos Dragões",
+   "theme": "peak",
+   "base": "peak",
+   "super": true
+  },
+  {
+   "id": "super_workshop",
+   "name": "Super Oficina Rúnica",
+   "theme": "workshop",
+   "base": "workshop",
+   "super": true
+  },
+  {
+   "id": "super_swamp",
+   "name": "Super Pântano Venenoso",
+   "theme": "swamp",
+   "base": "swamp",
+   "super": true
+  },
+  {
+   "id": "super_desert",
+   "name": "Super Deserto Escaldante",
+   "theme": "desert",
+   "base": "desert",
+   "super": true
+  },
+  {
+   "id": "super_coast",
+   "name": "Super Costa dos Naufrágios",
+   "theme": "coast",
+   "base": "coast",
+   "super": true
+  }
+ ],
+ "stages": [
+  {
+   "id": "0-1",
+   "world": "academy",
+   "name": "Primeira Magia",
+   "turns": 8,
+   "tutorialChapter": true,
+   "waves": [
+    [
+     {
+      "id": "goblin",
+      "hpMul": 0.5
+     }
+    ]
+   ],
+   "layout": [
+    {
+     "r": 5,
+     "c": 1,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 2,
+     "type": "fire"
+    },
+    {
+     "r": 4,
+     "c": 3,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 3,
+     "type": "ice"
+    },
+    {
+     "r": 5,
+     "c": 0,
+     "type": "bolt"
+    },
+    {
+     "r": 5,
+     "c": 4,
+     "type": "bolt"
+    },
+    {
+     "r": 6,
+     "c": 3,
+     "type": "sword"
+    }
+   ],
+   "tutorial": [
+    {
+     "text": "Arraste o Fogo destacado para baixo e alinhe 3 iguais!",
+     "move": [
+      [
+       4,
+       3
+      ],
+      [
+       5,
+       3
+      ]
+     ]
+    },
+    {
+     "text": "Isso! Toda combinação lança uma magia em TODOS os inimigos. Cada troca gasta 1 turno."
+    }
+   ]
+  },
+  {
+   "id": "0-2",
+   "world": "academy",
+   "name": "Fraquezas",
+   "turns": 8,
+   "tutorialChapter": true,
+   "waves": [
+    [
+     {
+      "id": "golem",
+      "hpMul": 0.5
+     }
+    ]
+   ],
+   "layout": [
+    {
+     "r": 3,
+     "c": 0,
+     "type": "fire"
+    },
+    {
+     "r": 3,
+     "c": 1,
+     "type": "fire"
+    },
+    {
+     "r": 2,
+     "c": 2,
+     "type": "fire"
+    },
+    {
+     "r": 3,
+     "c": 2,
+     "type": "bolt"
+    },
+    {
+     "r": 3,
+     "c": 3,
+     "type": "ice"
+    },
+    {
+     "r": 4,
+     "c": 2,
+     "type": "sword"
+    }
+   ],
+   "tutorial": [
+    {
+     "text": "O Golem é fraco a Fogo (×2) e resiste a Gelo (×½). Use o Fogo!",
+     "move": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "text": "Número amarelo = fraqueza. Quando você descobre uma, o ícone dela aparece embaixo do inimigo."
+    }
+   ]
+  },
+  {
+   "id": "0-3",
+   "world": "academy",
+   "name": "Runas e Bombas",
+   "turns": 9,
+   "tutorialChapter": true,
+   "waves": [
+    [
+     {
+      "id": "goblin",
+      "hpMul": 0.6
+     },
+     {
+      "id": "ember",
+      "hpMul": 0.6
+     }
+    ]
+   ],
+   "layout": [
+    {
+     "r": 5,
+     "c": 0,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 1,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 3,
+     "type": "fire"
+    },
+    {
+     "r": 4,
+     "c": 2,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 2,
+     "type": "ice"
+    },
+    {
+     "r": 5,
+     "c": 4,
+     "type": "sword"
+    },
+    {
+     "r": 6,
+     "c": 2,
+     "type": "bolt"
+    }
+   ],
+   "tutorial": [
+    {
+     "text": "Alinhe 4 iguais para criar uma Runa.",
+     "move": [
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "text": "Runa criada! Combine-a com peças iguais: ela limpa a linha inteira.",
+     "find": "special"
+    },
+    {
+     "text": "Formato L ou T cria uma Bomba (3×3). Trocar duas especiais entre si gera efeitos maiores!"
+    }
+   ]
+  },
+  {
+   "id": "0-4",
+   "world": "academy",
+   "name": "Estrela Arcana",
+   "turns": 9,
+   "tutorialChapter": true,
+   "waves": [
+    [
+     {
+      "id": "goblin",
+      "hpMul": 0.7
+     },
+     {
+      "id": "golem",
+      "hpMul": 0.5
+     }
+    ]
+   ],
+   "layout": [
+    {
+     "r": 5,
+     "c": 0,
+     "type": "bolt"
+    },
+    {
+     "r": 5,
+     "c": 1,
+     "type": "bolt"
+    },
+    {
+     "r": 5,
+     "c": 3,
+     "type": "bolt"
+    },
+    {
+     "r": 5,
+     "c": 4,
+     "type": "bolt"
+    },
+    {
+     "r": 4,
+     "c": 2,
+     "type": "bolt"
+    },
+    {
+     "r": 5,
+     "c": 2,
+     "type": "fire"
+    },
+    {
+     "r": 5,
+     "c": 5,
+     "type": "sword"
+    },
+    {
+     "r": 6,
+     "c": 2,
+     "type": "ice"
+    }
+   ],
+   "tutorial": [
+    {
+     "text": "Alinhe 5 iguais para criar a Estrela Arcana!",
+     "move": [
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "text": "Troque a Estrela com qualquer peça vizinha: ela limpa todas daquela cor.",
+     "find": "special"
+    },
+    {
+     "text": "Pronto! Agora é com você: vença a batalha."
+    }
+   ]
+  },
+  {
+   "id": "0-5",
+   "world": "academy",
+   "name": "Prova Final",
+   "turns": 15,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "tutorialChapter": true,
+   "waves": [
+    [
+     {
+      "id": "goblin",
+      "hpMul": 0.45
+     },
+     {
+      "id": "ember",
+      "hpMul": 0.45
+     }
+    ],
+    [
+     {
+      "id": "golem_ancient",
+      "name": "Golem Guardião",
+      "hpMul": 0.32,
+      "attack": {
+       "every": 2,
+       "steal": 1
+      },
+      "guardUntilAct": true
+     }
+    ]
+   ],
+   "tutorial": [
+    {
+     "text": "Última lição! Esta fase tem 2 ondas. Derrote a primeira para o chefe aparecer."
+    }
+   ],
+   "tips": {
+    "wave": "Onda 2: o CHEFE! Limpar uma onda dá +3 turnos. O ⏳ acima dele conta quantas jogadas faltam para ele agir. Aguente firme!",
+    "enemyAttack": "O chefe roubou 1 turno! Ele repete a cada 2 jogadas. Nos próximos capítulos os chefes também espalham obstáculos no tabuleiro."
+   }
+  },
+  {
+   "id": "1-1",
+   "world": "cave",
+   "name": "O Goblin",
+   "turns": 8,
+   "intro": "Troque peças vizinhas para alinhar 3. Cada troca válida gasta 1 turno.",
+   "waves": [
+    [
+     "goblin"
+    ]
+   ]
+  },
+  {
+   "id": "1-2",
+   "world": "cave",
+   "name": "O Golem",
+   "turns": 9,
+   "intro": "Golem é fraco a Fogo (dano ×2) e resiste a Gelo (×½).",
+   "waves": [
+    [
+     "golem"
+    ]
+   ]
+  },
+  {
+   "id": "1-3",
+   "world": "cave",
+   "name": "A Brasa Viva",
+   "turns": 9,
+   "intro": "Brasa Viva é fraca a Gelo e resiste a Fogo. 3 curas = +2 turnos.",
+   "waves": [
+    [
+     "ember",
+     "ember"
+    ]
+   ],
+   "board": "pequeno"
+  },
+  {
+   "id": "1-4",
+   "world": "cave",
+   "name": "Trio da Caverna",
+   "turns": 11,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 3
+    }
+   ],
+   "intro": "Gelo: a peça fica presa. Combine nela ou ao lado para quebrar.",
+   "waves": [
+    [
+     "golem",
+     "goblin",
+     "ember"
+    ]
+   ]
+  },
+  {
+   "id": "1-5",
+   "world": "cave",
+   "name": "Golem Ancião",
+   "turns": 15,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "intro": "Chefe! O número sobre ele conta as jogadas até ele espalhar mais gelo.",
+   "waves": [
+    [
+     "goblin",
+     "ember"
+    ],
+    [
+     "golem_ancient"
+    ]
+   ]
+  },
+  {
+   "id": "1-6",
+   "world": "cave",
+   "name": "Galerias Profundas",
+   "turns": 12,
+   "hpScale": 1.05,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "golem",
+     "ember",
+     "lizardman"
+    ]
+   ],
+   "board": "estalactites"
+  },
+  {
+   "id": "1-7",
+   "world": "cave",
+   "name": "Veio de Cristal",
+   "turns": 16,
+   "hpScale": 1.05,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "dragon_blue",
+     "ember"
+    ],
+    [
+     "golem",
+     "automaton"
+    ]
+   ]
+  },
+  {
+   "id": "1-8",
+   "world": "cave",
+   "name": "Lago Congelado",
+   "turns": 13,
+   "hpScale": 1.15,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "goblin",
+     "dragon",
+     "golem"
+    ]
+   ],
+   "board": "diamante"
+  },
+  {
+   "id": "1-9",
+   "world": "cave",
+   "name": "Covil do Alfa",
+   "turns": 16,
+   "hpScale": 1.05,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "ember",
+     "spark_elemental"
+    ],
+    [
+     {
+      "id": "golem",
+      "name": "Golem de Gelo Alfa",
+      "hpMul": 1.8
+     },
+     "mech_spider"
+    ]
+   ]
+  },
+  {
+   "id": "1-10",
+   "world": "cave",
+   "name": "Revanche: Golem Ancião",
+   "turns": 21,
+   "hpScale": 1.05,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "centaur",
+     "centaur",
+     "goblin"
+    ],
+    [
+     {
+      "id": "golem_ancient",
+      "name": "Golem Ancião Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "2-1",
+   "world": "forest",
+   "name": "Trilha dos Lobos",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 3
+    }
+   ],
+   "intro": "Raízes prendem peças e crescem a cada 2 jogadas em que você não quebrar nenhuma.",
+   "waves": [
+    [
+     "wolf",
+     "wolf",
+     "mushroom"
+    ]
+   ]
+  },
+  {
+   "id": "2-2",
+   "world": "forest",
+   "name": "Teia Antiga",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "spider",
+     "slime",
+     "spider"
+    ]
+   ]
+  },
+  {
+   "id": "2-3",
+   "world": "forest",
+   "name": "Brejo Viscoso",
+   "turns": 14,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "intro": "Duas ondas. Limpar uma onda dá +2 turnos.",
+   "waves": [
+    [
+     "slime",
+     "mushroom"
+    ],
+    [
+     "carnivorous_plant",
+     "slime"
+    ]
+   ],
+   "board": "clareira"
+  },
+  {
+   "id": "2-4",
+   "world": "forest",
+   "name": "Clareira das Raízes",
+   "difficulty": "hard",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "ent",
+     "wolf",
+     "carnivorous_plant"
+    ]
+   ]
+  },
+  {
+   "id": "2-5",
+   "world": "forest",
+   "name": "Ent Ancestral",
+   "turns": 16,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "spider",
+     "mushroom",
+     "wolf"
+    ],
+    [
+     "ent_elder"
+    ]
+   ]
+  },
+  {
+   "id": "2-6",
+   "world": "forest",
+   "name": "Bosque Retorcido",
+   "turns": 12,
+   "hpScale": 1.07,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "spider",
+     "wolf",
+     "spark_elemental"
+    ]
+   ],
+   "board": "bosque"
+  },
+  {
+   "id": "2-7",
+   "world": "forest",
+   "name": "Círculo de Cogumelos",
+   "turns": 16,
+   "hpScale": 1.07,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "orc",
+     "spider"
+    ],
+    [
+     "slime",
+     "turret"
+    ]
+   ]
+  },
+  {
+   "id": "2-8",
+   "world": "forest",
+   "name": "Charco Escuro",
+   "turns": 13,
+   "hpScale": 1.17,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "carnivorous_plant",
+     "magma_golem",
+     "wolf"
+    ]
+   ],
+   "board": "largo"
+  },
+  {
+   "id": "2-9",
+   "world": "forest",
+   "name": "Toca do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.07,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "carnivorous_plant",
+     "skeleton"
+    ],
+    [
+     {
+      "id": "ent",
+      "name": "Ent Alfa",
+      "hpMul": 1.8
+     },
+     "minotaur"
+    ]
+   ]
+  },
+  {
+   "id": "2-10",
+   "world": "forest",
+   "name": "Revanche: Ent Ancestral",
+   "turns": 21,
+   "hpScale": 1.07,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "mimic",
+     "giant_frog",
+     "carnivorous_plant"
+    ],
+    [
+     {
+      "id": "ent_elder",
+      "name": "Ent Ancestral Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "3-1",
+   "world": "crypt",
+   "name": "Portão dos Ossos",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 2
+    }
+   ],
+   "intro": "Maldição: o número na peça conta até roubar 1 turno. Destrua a peça para quebrar.",
+   "waves": [
+    [
+     "skeleton",
+     "bat",
+     "skeleton"
+    ]
+   ]
+  },
+  {
+   "id": "3-2",
+   "world": "crypt",
+   "name": "Galeria dos Arqueiros",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "skeleton_archer",
+     "zombie",
+     "skeleton_archer"
+    ]
+   ],
+   "board": "catacumba"
+  },
+  {
+   "id": "3-3",
+   "world": "crypt",
+   "name": "Corredor Assombrado",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "ghost",
+     "bat",
+     "bat"
+    ],
+    [
+     "zombie",
+     "ghost",
+     "skeleton"
+    ]
+   ]
+  },
+  {
+   "id": "3-4",
+   "world": "crypt",
+   "name": "Altar Sombrio",
+   "difficulty": "hard",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "shadow_elemental",
+     "skeleton_knight",
+     "ghost"
+    ]
+   ]
+  },
+  {
+   "id": "3-5",
+   "world": "crypt",
+   "name": "Rei dos Ossos",
+   "turns": 17,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 2
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "skeleton",
+     "skeleton_archer",
+     "zombie"
+    ],
+    [
+     "bone_king"
+    ]
+   ]
+  },
+  {
+   "id": "3-6",
+   "world": "crypt",
+   "name": "Catacumbas",
+   "turns": 12,
+   "hpScale": 1.09,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "ghost",
+     "skeleton",
+     "swamp_witch"
+    ]
+   ],
+   "board": "cruz"
+  },
+  {
+   "id": "3-7",
+   "world": "crypt",
+   "name": "Ossuário",
+   "turns": 16,
+   "hpScale": 1.09,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "golem",
+     "bat"
+    ],
+    [
+     "skeleton_archer",
+     "ember"
+    ]
+   ]
+  },
+  {
+   "id": "3-8",
+   "world": "crypt",
+   "name": "Capela Profanada",
+   "turns": 13,
+   "hpScale": 1.19,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "skeleton",
+     "mech_spider",
+     "shadow_elemental"
+    ]
+   ],
+   "board": "corredor"
+  },
+  {
+   "id": "3-9",
+   "world": "crypt",
+   "name": "Tumba do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.09,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "zombie",
+     "wolf"
+    ],
+    [
+     {
+      "id": "skeleton_knight",
+      "name": "Cavaleiro Esqueleto Alfa",
+      "hpMul": 1.8
+     },
+     "orc"
+    ]
+   ]
+  },
+  {
+   "id": "3-10",
+   "world": "crypt",
+   "name": "Revanche: Rei dos Ossos",
+   "turns": 21,
+   "hpScale": 1.09,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "crocodile",
+     "centaur",
+     "zombie"
+    ],
+    [
+     {
+      "id": "bone_king",
+      "name": "Rei dos Ossos Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "4-1",
+   "world": "road",
+   "name": "Emboscada",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "intro": "Correntes prendem a peça e precisam de 3 golpes para quebrar.",
+   "waves": [
+    [
+     "bandit",
+     "bandit",
+     "goblin"
+    ]
+   ]
+  },
+  {
+   "id": "4-2",
+   "world": "road",
+   "name": "Acampamento Orc",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "orc",
+     "bandit",
+     "orc"
+    ]
+   ],
+   "board": "estrada"
+  },
+  {
+   "id": "4-3",
+   "world": "road",
+   "name": "Baú Suspeito",
+   "turns": 12,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "bandit",
+     "goblin"
+    ],
+    [
+     "mimic",
+     "mimic"
+    ]
+   ]
+  },
+  {
+   "id": "4-4",
+   "world": "road",
+   "name": "Pedreira",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "stone_golem",
+     "orc",
+     "bandit"
+    ]
+   ]
+  },
+  {
+   "id": "4-5",
+   "world": "road",
+   "name": "Chefe Orc",
+   "turns": 17,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "orc",
+     "bandit",
+     "mimic"
+    ],
+    [
+     "orc_warlord"
+    ]
+   ]
+  },
+  {
+   "id": "4-6",
+   "world": "road",
+   "name": "Ponte dos Saqueadores",
+   "turns": 13,
+   "hpScale": 1.11,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "bandit",
+     "orc",
+     "goblin"
+    ]
+   ],
+   "board": "ponte"
+  },
+  {
+   "id": "4-7",
+   "world": "road",
+   "name": "Caravana Perdida",
+   "turns": 16,
+   "hpScale": 1.11,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "skeleton",
+     "goblin"
+    ],
+    [
+     "goblin",
+     "leech"
+    ]
+   ]
+  },
+  {
+   "id": "4-8",
+   "world": "road",
+   "name": "Forte Abandonado",
+   "turns": 13,
+   "hpScale": 1.21,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "mimic",
+     "naja",
+     "mimic"
+    ]
+   ],
+   "board": "cantos"
+  },
+  {
+   "id": "4-9",
+   "world": "road",
+   "name": "Arena do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.11,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "mimic",
+     "centaur"
+    ],
+    [
+     {
+      "id": "stone_golem",
+      "name": "Golem de Pedra Alfa",
+      "hpMul": 1.8
+     },
+     "dragon_blue"
+    ]
+   ]
+  },
+  {
+   "id": "4-10",
+   "world": "road",
+   "name": "Revanche: Chefe Orc",
+   "turns": 21,
+   "hpScale": 1.11,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "dragon_green",
+     "giant_frog",
+     "orc"
+    ],
+    [
+     {
+      "id": "orc_warlord",
+      "name": "Chefe Orc Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "5-1",
+   "world": "volcano",
+   "name": "Encosta de Cinzas",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 2
+    }
+   ],
+   "intro": "Lava prende peças e cresce a cada jogada em que você não apagar nenhuma.",
+   "waves": [
+    [
+     "ember",
+     "demon_minion",
+     "ember"
+    ]
+   ]
+  },
+  {
+   "id": "5-2",
+   "world": "volcano",
+   "name": "Tempestade de Faíscas",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "spark_elemental",
+     "demon_minion",
+     "spark_elemental"
+    ]
+   ]
+  },
+  {
+   "id": "5-3",
+   "world": "volcano",
+   "name": "Rio de Lava",
+   "turns": 16,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "ember",
+     "spark_elemental",
+     "ember"
+    ],
+    [
+     "magma_golem",
+     "demon_minion"
+    ]
+   ],
+   "board": "grande"
+  },
+  {
+   "id": "5-4",
+   "world": "volcano",
+   "name": "Ninho do Dragão",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "dragon",
+     "dragon",
+     "demon_minion"
+    ]
+   ]
+  },
+  {
+   "id": "5-5",
+   "world": "volcano",
+   "name": "Dragão Rubro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "magma_golem",
+     "demon_minion",
+     "spark_elemental"
+    ],
+    [
+     "red_dragon"
+    ]
+   ]
+  },
+  {
+   "id": "5-6",
+   "world": "volcano",
+   "name": "Câmara de Cinzas",
+   "turns": 14,
+   "hpScale": 1.13,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "magma_golem",
+     "dragon",
+     "ent"
+    ]
+   ],
+   "board": "ampulheta"
+  },
+  {
+   "id": "5-7",
+   "world": "volcano",
+   "name": "Fendas Ardentes",
+   "turns": 16,
+   "hpScale": 1.13,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "skeleton",
+     "dragon"
+    ],
+    [
+     "spark_elemental",
+     "mushroom"
+    ]
+   ]
+  },
+  {
+   "id": "5-8",
+   "world": "volcano",
+   "name": "Trono de Obsidiana",
+   "turns": 13,
+   "hpScale": 1.23,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "dragon",
+     "bat_vampire",
+     "dragon"
+    ]
+   ],
+   "board": "cantos"
+  },
+  {
+   "id": "5-9",
+   "world": "volcano",
+   "name": "Ninho do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.13,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "ember",
+     "bat_vampire"
+    ],
+    [
+     {
+      "id": "magma_golem",
+      "name": "Golem de Magma Alfa",
+      "hpMul": 1.8
+     },
+     "ent"
+    ]
+   ]
+  },
+  {
+   "id": "5-10",
+   "world": "volcano",
+   "name": "Revanche: Dragão Rubro",
+   "turns": 21,
+   "hpScale": 1.13,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "dragon_green",
+     "leech",
+     "dragon"
+    ],
+    [
+     {
+      "id": "red_dragon",
+      "name": "Dragão Rubro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "6-1",
+   "world": "castle",
+   "name": "Portões Carmesins",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 3
+    }
+   ],
+   "intro": "Cristal de Sangue prende a peça (2 golpes) e cresce a cada 3 jogadas sem quebrar nenhum.",
+   "waves": [
+    [
+     "bat_vampire",
+     "dark_elf",
+     "bat_vampire"
+    ]
+   ]
+  },
+  {
+   "id": "6-2",
+   "world": "castle",
+   "name": "Galeria de Retratos",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "vampire_female",
+     "dark_elf"
+    ]
+   ],
+   "board": "ameias"
+  },
+  {
+   "id": "6-3",
+   "world": "castle",
+   "name": "Cripta Real",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "bat_vampire",
+     "bat_vampire",
+     "vampire_female"
+    ],
+    [
+     "vampire_male",
+     "dark_elf"
+    ]
+   ]
+  },
+  {
+   "id": "6-4",
+   "world": "castle",
+   "name": "Salão de Baile",
+   "difficulty": "hard",
+   "turns": 13,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "vampire_male",
+     "vampire_female",
+     "dark_elf"
+    ]
+   ]
+  },
+  {
+   "id": "6-5",
+   "world": "castle",
+   "name": "Conde Vampiro",
+   "turns": 18,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "vampire_female",
+     "dark_elf",
+     "bat_vampire"
+    ],
+    [
+     "count_vampire"
+    ]
+   ]
+  },
+  {
+   "id": "6-6",
+   "world": "castle",
+   "name": "Biblioteca Proibida",
+   "turns": 12,
+   "hpScale": 1.15,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "vampire_male",
+     "vampire_female",
+     "orc"
+    ]
+   ],
+   "board": "torres"
+  },
+  {
+   "id": "6-7",
+   "world": "castle",
+   "name": "Masmorras",
+   "turns": 16,
+   "hpScale": 1.15,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "dragon",
+     "vampire_male"
+    ],
+    [
+     "bat_vampire",
+     "lizardman"
+    ]
+   ]
+  },
+  {
+   "id": "6-8",
+   "world": "castle",
+   "name": "Torre Carmesim",
+   "turns": 14,
+   "hpScale": 1.25,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "vampire_female",
+     "ember",
+     "dark_elf"
+    ]
+   ],
+   "board": "largo"
+  },
+  {
+   "id": "6-9",
+   "world": "castle",
+   "name": "Cripta do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.15,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "bat_vampire",
+     "spark_elemental"
+    ],
+    [
+     {
+      "id": "vampire_male",
+      "name": "Vampiro Alfa",
+      "hpMul": 1.8
+     },
+     "stone_golem"
+    ]
+   ]
+  },
+  {
+   "id": "6-10",
+   "world": "castle",
+   "name": "Revanche: Conde Vampiro",
+   "turns": 21,
+   "hpScale": 1.15,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "ember",
+     "ember",
+     "dark_elf"
+    ],
+    [
+     {
+      "id": "count_vampire",
+      "name": "Conde Vampiro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "board": "ameias"
+  },
+  {
+   "id": "7-1",
+   "world": "peak",
+   "name": "Trilha dos Goblins Verdes",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 3
+    }
+   ],
+   "intro": "Rocha prende a peça e precisa de 4 golpes. Combine ao lado dela várias vezes.",
+   "waves": [
+    [
+     "goblin_green",
+     "goblin_green",
+     "centaur"
+    ]
+   ]
+  },
+  {
+   "id": "7-2",
+   "world": "peak",
+   "name": "Planície dos Centauros",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "centaur",
+     "centaur",
+     "goblin_green"
+    ]
+   ]
+  },
+  {
+   "id": "7-3",
+   "world": "peak",
+   "name": "Labirinto",
+   "turns": 16,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "minotaur",
+     "goblin_green"
+    ],
+    [
+     "minotaur",
+     "centaur"
+    ]
+   ],
+   "board": "pico"
+  },
+  {
+   "id": "7-4",
+   "world": "peak",
+   "name": "Ninho Duplo",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "dragon_green",
+     "dragon_blue"
+    ]
+   ]
+  },
+  {
+   "id": "7-5",
+   "world": "peak",
+   "name": "Rei Minotauro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "dragon_green",
+     "centaur",
+     "goblin_green"
+    ],
+    [
+     "minotaur_king"
+    ]
+   ]
+  },
+  {
+   "id": "7-6",
+   "world": "peak",
+   "name": "Passagem Gelada",
+   "turns": 12,
+   "hpScale": 1.17,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "dragon_blue",
+     "dragon_blue",
+     "mummy"
+    ]
+   ],
+   "board": "escada"
+  },
+  {
+   "id": "7-7",
+   "world": "peak",
+   "name": "Ruínas do Céu",
+   "turns": 16,
+   "hpScale": 1.17,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "sandworm",
+     "minotaur"
+    ],
+    [
+     "goblin_green",
+     "swamp_witch"
+    ]
+   ]
+  },
+  {
+   "id": "7-8",
+   "world": "peak",
+   "name": "Ninho Alto",
+   "turns": 13,
+   "hpScale": 1.27,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "centaur",
+     "djinn",
+     "minotaur"
+    ]
+   ],
+   "board": "grande"
+  },
+  {
+   "id": "7-9",
+   "world": "peak",
+   "name": "Cume do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.17,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "minotaur",
+     "stone_golem"
+    ],
+    [
+     {
+      "id": "minotaur",
+      "name": "Minotauro Alfa",
+      "hpMul": 1.8
+     },
+     "goblin"
+    ]
+   ]
+  },
+  {
+   "id": "7-10",
+   "world": "peak",
+   "name": "Revanche: Rei Minotauro",
+   "turns": 21,
+   "hpScale": 1.17,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "leech",
+     "naja",
+     "minotaur"
+    ],
+    [
+     {
+      "id": "minotaur_king",
+      "name": "Rei Minotauro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "8-1",
+   "world": "workshop",
+   "name": "Linha de Montagem",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 1
+    }
+   ],
+   "intro": "Bomba-relógio: a cada 5 jogadas explode e rouba 2 turnos. Destrua a peça para desarmar.",
+   "waves": [
+    [
+     "automaton",
+     "gnome_engineer"
+    ]
+   ]
+  },
+  {
+   "id": "8-2",
+   "world": "workshop",
+   "name": "Sala das Torretas",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "turret",
+     "gnome_engineer",
+     "turret"
+    ]
+   ],
+   "board": "engrenagem"
+  },
+  {
+   "id": "8-3",
+   "world": "workshop",
+   "name": "Ninho de Aço",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 1
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "mech_spider",
+     "mech_spider"
+    ],
+    [
+     "automaton",
+     "gnome_engineer"
+    ]
+   ]
+  },
+  {
+   "id": "8-4",
+   "world": "workshop",
+   "name": "Fornalha Central",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "automaton",
+     "turret",
+     "mech_spider"
+    ]
+   ]
+  },
+  {
+   "id": "8-5",
+   "world": "workshop",
+   "name": "Colosso de Ferro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 1
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "gnome_engineer",
+     "turret",
+     "mech_spider"
+    ],
+    [
+     "iron_colossus"
+    ]
+   ]
+  },
+  {
+   "id": "8-6",
+   "world": "workshop",
+   "name": "Depósito de Peças",
+   "turns": 12,
+   "hpScale": 1.19,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "gnome_engineer",
+     "automaton",
+     "vampire_male"
+    ]
+   ],
+   "board": "estalactites"
+  },
+  {
+   "id": "8-7",
+   "world": "workshop",
+   "name": "Correia Infinita",
+   "turns": 16,
+   "hpScale": 1.19,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "giant_frog",
+     "mech_spider"
+    ],
+    [
+     "mech_spider",
+     "ghost"
+    ]
+   ]
+  },
+  {
+   "id": "8-8",
+   "world": "workshop",
+   "name": "Laboratório Gnomo",
+   "turns": 13,
+   "hpScale": 1.29,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "mech_spider",
+     "goblin_green",
+     "mech_spider"
+    ]
+   ],
+   "board": "largo"
+  },
+  {
+   "id": "8-9",
+   "world": "workshop",
+   "name": "Hangar do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.19,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "turret",
+     "ember"
+    ],
+    [
+     {
+      "id": "automaton",
+      "name": "Autômato Alfa",
+      "hpMul": 1.8
+     },
+     "demon_minion"
+    ]
+   ]
+  },
+  {
+   "id": "8-10",
+   "world": "workshop",
+   "name": "Revanche: Colosso de Ferro",
+   "turns": 21,
+   "hpScale": 1.19,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "centaur",
+     "dark_elf",
+     "gnome_engineer"
+    ],
+    [
+     {
+      "id": "iron_colossus",
+      "name": "Colosso de Ferro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "9-1",
+   "world": "swamp",
+   "name": "Margem Lodosa",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "intro": "Gosma prende a peça e se espalha a cada jogada em que você não limpar nenhuma.",
+   "waves": [
+    [
+     "giant_frog",
+     "leech",
+     "giant_frog"
+    ]
+   ]
+  },
+  {
+   "id": "9-2",
+   "world": "swamp",
+   "name": "Aldeia dos Lagartos",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "lizardman",
+     "lizardman",
+     "leech"
+    ]
+   ]
+  },
+  {
+   "id": "9-3",
+   "world": "swamp",
+   "name": "Cabana da Bruxa",
+   "turns": 13,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "swamp_witch",
+     "giant_frog"
+    ]
+   ],
+   "board": "diamante"
+  },
+  {
+   "id": "9-4",
+   "world": "swamp",
+   "name": "Rio dos Crocodilos",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "crocodile",
+     "leech"
+    ],
+    [
+     "crocodile",
+     "lizardman"
+    ]
+   ]
+  },
+  {
+   "id": "9-5",
+   "world": "swamp",
+   "name": "Hidra",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "swamp_witch",
+     "crocodile",
+     "giant_frog"
+    ],
+    [
+     "hydra"
+    ]
+   ]
+  },
+  {
+   "id": "9-6",
+   "world": "swamp",
+   "name": "Névoa Verde",
+   "turns": 12,
+   "hpScale": 1.21,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "leech",
+     "leech",
+     "carnivorous_plant"
+    ]
+   ],
+   "board": "pocas"
+  },
+  {
+   "id": "9-7",
+   "world": "swamp",
+   "name": "Ilhas Flutuantes",
+   "turns": 16,
+   "hpScale": 1.21,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "skeleton_archer",
+     "crocodile"
+    ],
+    [
+     "giant_frog",
+     "mushroom"
+    ]
+   ]
+  },
+  {
+   "id": "9-8",
+   "world": "swamp",
+   "name": "Raízes Afogadas",
+   "turns": 13,
+   "hpScale": 1.31,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     "giant_frog",
+     "ghost",
+     "swamp_witch"
+    ]
+   ],
+   "board": "grande"
+  },
+  {
+   "id": "9-9",
+   "world": "swamp",
+   "name": "Lagoa do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.21,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "lizardman",
+     "ghost"
+    ],
+    [
+     {
+      "id": "crocodile",
+      "name": "Crocodilo Alfa",
+      "hpMul": 1.8
+     },
+     "mushroom"
+    ]
+   ]
+  },
+  {
+   "id": "9-10",
+   "world": "swamp",
+   "name": "Revanche: Hidra",
+   "turns": 21,
+   "hpScale": 1.21,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "zombie",
+     "skeleton",
+     "giant_frog"
+    ],
+    [
+     {
+      "id": "hydra",
+      "name": "Hidra Furiosa",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "10-1",
+   "world": "desert",
+   "name": "Dunas Vermelhas",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "intro": "Areia Movediça prende a peça (2 golpes) e avança a cada 2 jogadas sem limpar nenhuma.",
+   "waves": [
+    [
+     "giant_scorpion",
+     "naja"
+    ]
+   ]
+  },
+  {
+   "id": "10-2",
+   "world": "desert",
+   "name": "Tumba Esquecida",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "mummy",
+     "mummy",
+     "naja"
+    ]
+   ],
+   "board": "piramide"
+  },
+  {
+   "id": "10-3",
+   "world": "desert",
+   "name": "Mar de Areia",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "sandworm",
+     "giant_scorpion"
+    ]
+   ]
+  },
+  {
+   "id": "10-4",
+   "world": "desert",
+   "name": "Oásis Encantado",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "djinn",
+     "naja"
+    ],
+    [
+     "djinn",
+     "mummy",
+     "giant_scorpion"
+    ]
+   ]
+  },
+  {
+   "id": "10-5",
+   "world": "desert",
+   "name": "Esfinge",
+   "turns": 20,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "mummy",
+     "sandworm",
+     "djinn"
+    ],
+    [
+     "sphinx"
+    ]
+   ]
+  },
+  {
+   "id": "10-6",
+   "world": "desert",
+   "name": "Cânion Seco",
+   "turns": 13,
+   "hpScale": 1.23,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "giant_scorpion",
+     "giant_scorpion",
+     "mushroom"
+    ]
+   ],
+   "board": "ampulheta"
+  },
+  {
+   "id": "10-7",
+   "world": "desert",
+   "name": "Pirâmide Menor",
+   "turns": 16,
+   "hpScale": 1.23,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "goblin_green",
+     "djinn"
+    ],
+    [
+     "mummy",
+     "magma_golem"
+    ]
+   ]
+  },
+  {
+   "id": "10-8",
+   "world": "desert",
+   "name": "Tempestade de Areia",
+   "turns": 13,
+   "hpScale": 1.33,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "djinn",
+     "goblin",
+     "naja"
+    ]
+   ],
+   "board": "cantos"
+  },
+  {
+   "id": "10-9",
+   "world": "desert",
+   "name": "Templo do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.23,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "mummy",
+     "spider"
+    ],
+    [
+     {
+      "id": "sandworm",
+      "name": "Verme da Areia Alfa",
+      "hpMul": 1.8
+     },
+     "wolf"
+    ]
+   ]
+  },
+  {
+   "id": "10-10",
+   "world": "desert",
+   "name": "Revanche: Esfinge",
+   "turns": 21,
+   "hpScale": 1.23,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "wolf",
+     "goblin",
+     "djinn"
+    ],
+    [
+     {
+      "id": "sphinx",
+      "name": "Esfinge Furiosa",
+      "hpMul": 1.3
+     }
+    ]
+   ]
+  },
+  {
+   "id": "11-1",
+   "world": "coast",
+   "name": "Praia dos Destroços",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "intro": "Coral prende a peça, precisa de 3 golpes e cresce a cada 4 jogadas sem quebrar nenhum.",
+   "waves": [
+    [
+     "giant_crab",
+     "jellyfish"
+    ]
+   ]
+  },
+  {
+   "id": "11-2",
+   "world": "coast",
+   "name": "Navio Fantasma",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "skeleton_pirate",
+     "skeleton_pirate",
+     "jellyfish"
+    ]
+   ]
+  },
+  {
+   "id": "11-3",
+   "world": "coast",
+   "name": "Recife Elétrico",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "electric_eel",
+     "giant_crab"
+    ]
+   ],
+   "board": "grande"
+  },
+  {
+   "id": "11-4",
+   "world": "coast",
+   "name": "Palácio Submerso",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     "triton",
+     "electric_eel"
+    ],
+    [
+     "triton",
+     "skeleton_pirate",
+     "jellyfish"
+    ]
+   ]
+  },
+  {
+   "id": "11-5",
+   "world": "coast",
+   "name": "Kraken",
+   "turns": 20,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     "skeleton_pirate",
+     "triton",
+     "giant_crab"
+    ],
+    [
+     "kraken"
+    ]
+   ]
+  },
+  {
+   "id": "11-6",
+   "world": "coast",
+   "name": "Enseada Sombria",
+   "turns": 15,
+   "hpScale": 1.25,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "skeleton_pirate",
+     "triton",
+     "giant_frog"
+    ]
+   ],
+   "board": "ilhas"
+  },
+  {
+   "id": "11-7",
+   "world": "coast",
+   "name": "Tesouro Afundado",
+   "turns": 16,
+   "hpScale": 1.25,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     "orc",
+     "electric_eel"
+    ],
+    [
+     "jellyfish",
+     "leech"
+    ]
+   ]
+  },
+  {
+   "id": "11-8",
+   "world": "coast",
+   "name": "Farol Quebrado",
+   "turns": 13,
+   "hpScale": 1.35,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "electric_eel",
+     "sandworm",
+     "jellyfish"
+    ]
+   ],
+   "board": "diamante"
+  },
+  {
+   "id": "11-9",
+   "world": "coast",
+   "name": "Gruta do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.25,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     "giant_crab",
+     "ember"
+    ],
+    [
+     {
+      "id": "giant_crab",
+      "name": "Caranguejo Gigante Alfa",
+      "hpMul": 1.8
+     },
+     "skeleton"
+    ]
+   ]
+  },
+  {
+   "id": "11-10",
+   "world": "coast",
+   "name": "Revanche: Kraken",
+   "turns": 21,
+   "hpScale": 1.25,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     "spider",
+     "lizardman",
+     "triton"
+    ],
+    [
+     {
+      "id": "kraken",
+      "name": "Kraken Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "board": "largo"
+  },
+  {
+   "id": "12-1",
+   "world": "super_cave",
+   "name": "O Goblin",
+   "turns": 8,
+   "intro": "Troque peças vizinhas para alinhar 3. Cada troca válida gasta 1 turno.",
+   "waves": [
+    [
+     {
+      "id": "super_goblin"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "obstacles": [],
+   "superOf": "1-1"
+  },
+  {
+   "id": "12-2",
+   "world": "super_cave",
+   "name": "O Golem",
+   "turns": 9,
+   "intro": "Golem é fraco a Fogo (dano ×2) e resiste a Gelo (×½).",
+   "waves": [
+    [
+     {
+      "id": "super_golem"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "obstacles": [],
+   "superOf": "1-2"
+  },
+  {
+   "id": "12-3",
+   "world": "super_cave",
+   "name": "A Brasa Viva",
+   "turns": 9,
+   "intro": "Brasa Viva é fraca a Gelo e resiste a Fogo. 3 curas = +2 turnos.",
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_ember"
+     }
+    ]
+   ],
+   "board": "pequeno",
+   "hpScale": 1.15,
+   "obstacles": [],
+   "superOf": "1-3"
+  },
+  {
+   "id": "12-4",
+   "world": "super_cave",
+   "name": "Trio da Caverna",
+   "turns": 11,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 3
+    }
+   ],
+   "intro": "Gelo: a peça fica presa. Combine nela ou ao lado para quebrar.",
+   "waves": [
+    [
+     {
+      "id": "super_golem"
+     },
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_ember"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "1-4"
+  },
+  {
+   "id": "12-5",
+   "world": "super_cave",
+   "name": "Golem Ancião",
+   "turns": 15,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "intro": "Chefe! O número sobre ele conta as jogadas até ele espalhar mais gelo.",
+   "waves": [
+    [
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_ember"
+     }
+    ],
+    [
+     {
+      "id": "super_golem_ancient"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "1-5"
+  },
+  {
+   "id": "12-6",
+   "world": "super_cave",
+   "name": "Galerias Profundas",
+   "turns": 12,
+   "hpScale": 1.21,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_golem"
+     },
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_lizardman"
+     }
+    ]
+   ],
+   "board": "estalactites",
+   "superOf": "1-6"
+  },
+  {
+   "id": "12-7",
+   "world": "super_cave",
+   "name": "Veio de Cristal",
+   "turns": 16,
+   "hpScale": 1.21,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon_blue"
+     },
+     {
+      "id": "super_ember"
+     }
+    ],
+    [
+     {
+      "id": "super_golem"
+     },
+     {
+      "id": "super_automaton"
+     }
+    ]
+   ],
+   "superOf": "1-7"
+  },
+  {
+   "id": "12-8",
+   "world": "super_cave",
+   "name": "Lago Congelado",
+   "turns": 13,
+   "hpScale": 1.32,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_golem"
+     }
+    ]
+   ],
+   "board": "diamante",
+   "superOf": "1-8"
+  },
+  {
+   "id": "12-9",
+   "world": "super_cave",
+   "name": "Covil do Alfa",
+   "turns": 16,
+   "hpScale": 1.21,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_spark_elemental"
+     }
+    ],
+    [
+     {
+      "id": "super_golem",
+      "name": "Super Golem de Gelo Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ]
+   ],
+   "superOf": "1-9"
+  },
+  {
+   "id": "12-10",
+   "world": "super_cave",
+   "name": "Revanche: Golem Ancião",
+   "turns": 21,
+   "hpScale": 1.21,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "ice",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_goblin"
+     }
+    ],
+    [
+     {
+      "id": "super_golem_ancient",
+      "name": "Super Golem Ancião Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "1-10"
+  },
+  {
+   "id": "13-1",
+   "world": "super_forest",
+   "name": "Trilha dos Lobos",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "intro": "Raízes prendem peças e crescem a cada 2 jogadas em que você não quebrar nenhuma.",
+   "waves": [
+    [
+     {
+      "id": "super_wolf"
+     },
+     {
+      "id": "super_wolf"
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "2-1"
+  },
+  {
+   "id": "13-2",
+   "world": "super_forest",
+   "name": "Teia Antiga",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_spider"
+     },
+     {
+      "id": "super_slime"
+     },
+     {
+      "id": "super_spider"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "2-2"
+  },
+  {
+   "id": "13-3",
+   "world": "super_forest",
+   "name": "Brejo Viscoso",
+   "turns": 14,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "intro": "Duas ondas. Limpar uma onda dá +2 turnos.",
+   "waves": [
+    [
+     {
+      "id": "super_slime"
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ],
+    [
+     {
+      "id": "super_carnivorous_plant"
+     },
+     {
+      "id": "super_slime"
+     }
+    ]
+   ],
+   "board": "clareira",
+   "hpScale": 1.15,
+   "superOf": "2-3"
+  },
+  {
+   "id": "13-4",
+   "world": "super_forest",
+   "name": "Clareira das Raízes",
+   "difficulty": "hard",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 6
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_ent"
+     },
+     {
+      "id": "super_wolf"
+     },
+     {
+      "id": "super_carnivorous_plant"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "2-4"
+  },
+  {
+   "id": "13-5",
+   "world": "super_forest",
+   "name": "Ent Ancestral",
+   "turns": 16,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_spider"
+     },
+     {
+      "id": "super_mushroom"
+     },
+     {
+      "id": "super_wolf"
+     }
+    ],
+    [
+     {
+      "id": "super_ent_elder"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "2-5"
+  },
+  {
+   "id": "13-6",
+   "world": "super_forest",
+   "name": "Bosque Retorcido",
+   "turns": 12,
+   "hpScale": 1.23,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_spider"
+     },
+     {
+      "id": "super_wolf"
+     },
+     {
+      "id": "super_spark_elemental"
+     }
+    ]
+   ],
+   "board": "bosque",
+   "superOf": "2-6"
+  },
+  {
+   "id": "13-7",
+   "world": "super_forest",
+   "name": "Círculo de Cogumelos",
+   "turns": 16,
+   "hpScale": 1.23,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_spider"
+     }
+    ],
+    [
+     {
+      "id": "super_slime"
+     },
+     {
+      "id": "super_turret"
+     }
+    ]
+   ],
+   "superOf": "2-7"
+  },
+  {
+   "id": "13-8",
+   "world": "super_forest",
+   "name": "Charco Escuro",
+   "turns": 13,
+   "hpScale": 1.35,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_carnivorous_plant"
+     },
+     {
+      "id": "super_magma_golem"
+     },
+     {
+      "id": "super_wolf"
+     }
+    ]
+   ],
+   "board": "largo",
+   "superOf": "2-8"
+  },
+  {
+   "id": "13-9",
+   "world": "super_forest",
+   "name": "Toca do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.23,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_carnivorous_plant"
+     },
+     {
+      "id": "super_skeleton"
+     }
+    ],
+    [
+     {
+      "id": "super_ent",
+      "name": "Super Ent Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_minotaur"
+     }
+    ]
+   ],
+   "superOf": "2-9"
+  },
+  {
+   "id": "13-10",
+   "world": "super_forest",
+   "name": "Revanche: Ent Ancestral",
+   "turns": 21,
+   "hpScale": 1.23,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "roots",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mimic"
+     },
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_carnivorous_plant"
+     }
+    ],
+    [
+     {
+      "id": "super_ent_elder",
+      "name": "Super Ent Ancestral Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "2-10"
+  },
+  {
+   "id": "14-1",
+   "world": "super_crypt",
+   "name": "Portão dos Ossos",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "intro": "Maldição: o número na peça conta até roubar 1 turno. Destrua a peça para quebrar.",
+   "waves": [
+    [
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_bat"
+     },
+     {
+      "id": "super_skeleton"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "3-1"
+  },
+  {
+   "id": "14-2",
+   "world": "super_crypt",
+   "name": "Galeria dos Arqueiros",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton_archer"
+     },
+     {
+      "id": "super_zombie"
+     },
+     {
+      "id": "super_skeleton_archer"
+     }
+    ]
+   ],
+   "board": "catacumba",
+   "hpScale": 1.15,
+   "superOf": "3-2"
+  },
+  {
+   "id": "14-3",
+   "world": "super_crypt",
+   "name": "Corredor Assombrado",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_ghost"
+     },
+     {
+      "id": "super_bat"
+     },
+     {
+      "id": "super_bat"
+     }
+    ],
+    [
+     {
+      "id": "super_zombie"
+     },
+     {
+      "id": "super_ghost"
+     },
+     {
+      "id": "super_skeleton"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "3-3"
+  },
+  {
+   "id": "14-4",
+   "world": "super_crypt",
+   "name": "Altar Sombrio",
+   "difficulty": "hard",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_shadow_elemental"
+     },
+     {
+      "id": "super_skeleton_knight"
+     },
+     {
+      "id": "super_ghost"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "3-4"
+  },
+  {
+   "id": "14-5",
+   "world": "super_crypt",
+   "name": "Rei dos Ossos",
+   "turns": 17,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_skeleton_archer"
+     },
+     {
+      "id": "super_zombie"
+     }
+    ],
+    [
+     {
+      "id": "super_bone_king"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "3-5"
+  },
+  {
+   "id": "14-6",
+   "world": "super_crypt",
+   "name": "Catacumbas",
+   "turns": 12,
+   "hpScale": 1.25,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_ghost"
+     },
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_swamp_witch"
+     }
+    ]
+   ],
+   "board": "cruz",
+   "superOf": "3-6"
+  },
+  {
+   "id": "14-7",
+   "world": "super_crypt",
+   "name": "Ossuário",
+   "turns": 16,
+   "hpScale": 1.25,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_golem"
+     },
+     {
+      "id": "super_bat"
+     }
+    ],
+    [
+     {
+      "id": "super_skeleton_archer"
+     },
+     {
+      "id": "super_ember"
+     }
+    ]
+   ],
+   "superOf": "3-7"
+  },
+  {
+   "id": "14-8",
+   "world": "super_crypt",
+   "name": "Capela Profanada",
+   "turns": 13,
+   "hpScale": 1.37,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 6
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_mech_spider"
+     },
+     {
+      "id": "super_shadow_elemental"
+     }
+    ]
+   ],
+   "board": "corredor",
+   "superOf": "3-8"
+  },
+  {
+   "id": "14-9",
+   "world": "super_crypt",
+   "name": "Tumba do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.25,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_zombie"
+     },
+     {
+      "id": "super_wolf"
+     }
+    ],
+    [
+     {
+      "id": "super_skeleton_knight",
+      "name": "Super Cavaleiro Esqueleto Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_orc"
+     }
+    ]
+   ],
+   "superOf": "3-9"
+  },
+  {
+   "id": "14-10",
+   "world": "super_crypt",
+   "name": "Revanche: Rei dos Ossos",
+   "turns": 21,
+   "hpScale": 1.25,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "curse",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_crocodile"
+     },
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_zombie"
+     }
+    ],
+    [
+     {
+      "id": "super_bone_king",
+      "name": "Super Rei dos Ossos Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "3-10"
+  },
+  {
+   "id": "15-1",
+   "world": "super_road",
+   "name": "Emboscada",
+   "turns": 10,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "intro": "Correntes prendem a peça e precisam de 3 golpes para quebrar.",
+   "waves": [
+    [
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_goblin"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "4-1"
+  },
+  {
+   "id": "15-2",
+   "world": "super_road",
+   "name": "Acampamento Orc",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_orc"
+     }
+    ]
+   ],
+   "board": "estrada",
+   "hpScale": 1.15,
+   "superOf": "4-2"
+  },
+  {
+   "id": "15-3",
+   "world": "super_road",
+   "name": "Baú Suspeito",
+   "turns": 12,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_goblin"
+     }
+    ],
+    [
+     {
+      "id": "super_mimic"
+     },
+     {
+      "id": "super_mimic"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "4-3"
+  },
+  {
+   "id": "15-4",
+   "world": "super_road",
+   "name": "Pedreira",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 6
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_stone_golem"
+     },
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_bandit"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "4-4"
+  },
+  {
+   "id": "15-5",
+   "world": "super_road",
+   "name": "Chefe Orc",
+   "turns": 17,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_mimic"
+     }
+    ],
+    [
+     {
+      "id": "super_orc_warlord"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "4-5"
+  },
+  {
+   "id": "15-6",
+   "world": "super_road",
+   "name": "Ponte dos Saqueadores",
+   "turns": 13,
+   "hpScale": 1.28,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_bandit"
+     },
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_goblin"
+     }
+    ]
+   ],
+   "board": "ponte",
+   "superOf": "4-6"
+  },
+  {
+   "id": "15-7",
+   "world": "super_road",
+   "name": "Caravana Perdida",
+   "turns": 16,
+   "hpScale": 1.28,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_goblin"
+     }
+    ],
+    [
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_leech"
+     }
+    ]
+   ],
+   "superOf": "4-7"
+  },
+  {
+   "id": "15-8",
+   "world": "super_road",
+   "name": "Forte Abandonado",
+   "turns": 13,
+   "hpScale": 1.39,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mimic"
+     },
+     {
+      "id": "super_naja"
+     },
+     {
+      "id": "super_mimic"
+     }
+    ]
+   ],
+   "board": "cantos",
+   "superOf": "4-8"
+  },
+  {
+   "id": "15-9",
+   "world": "super_road",
+   "name": "Arena do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.28,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mimic"
+     },
+     {
+      "id": "super_centaur"
+     }
+    ],
+    [
+     {
+      "id": "super_stone_golem",
+      "name": "Super Golem de Pedra Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_dragon_blue"
+     }
+    ]
+   ],
+   "superOf": "4-9"
+  },
+  {
+   "id": "15-10",
+   "world": "super_road",
+   "name": "Revanche: Chefe Orc",
+   "turns": 21,
+   "hpScale": 1.28,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "chains",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon_green"
+     },
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_orc"
+     }
+    ],
+    [
+     {
+      "id": "super_orc_warlord",
+      "name": "Super Chefe Orc Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "4-10"
+  },
+  {
+   "id": "16-1",
+   "world": "super_volcano",
+   "name": "Encosta de Cinzas",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "intro": "Lava prende peças e cresce a cada jogada em que você não apagar nenhuma.",
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_demon_minion"
+     },
+     {
+      "id": "super_ember"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "5-1"
+  },
+  {
+   "id": "16-2",
+   "world": "super_volcano",
+   "name": "Tempestade de Faíscas",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_spark_elemental"
+     },
+     {
+      "id": "super_demon_minion"
+     },
+     {
+      "id": "super_spark_elemental"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "5-2"
+  },
+  {
+   "id": "16-3",
+   "world": "super_volcano",
+   "name": "Rio de Lava",
+   "turns": 16,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_spark_elemental"
+     },
+     {
+      "id": "super_ember"
+     }
+    ],
+    [
+     {
+      "id": "super_magma_golem"
+     },
+     {
+      "id": "super_demon_minion"
+     }
+    ]
+   ],
+   "board": "grande",
+   "hpScale": 1.15,
+   "superOf": "5-3"
+  },
+  {
+   "id": "16-4",
+   "world": "super_volcano",
+   "name": "Ninho do Dragão",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_demon_minion"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "5-4"
+  },
+  {
+   "id": "16-5",
+   "world": "super_volcano",
+   "name": "Dragão Rubro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_magma_golem"
+     },
+     {
+      "id": "super_demon_minion"
+     },
+     {
+      "id": "super_spark_elemental"
+     }
+    ],
+    [
+     {
+      "id": "super_red_dragon"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "5-5"
+  },
+  {
+   "id": "16-6",
+   "world": "super_volcano",
+   "name": "Câmara de Cinzas",
+   "turns": 14,
+   "hpScale": 1.3,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_magma_golem"
+     },
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_ent"
+     }
+    ]
+   ],
+   "board": "ampulheta",
+   "superOf": "5-6"
+  },
+  {
+   "id": "16-7",
+   "world": "super_volcano",
+   "name": "Fendas Ardentes",
+   "turns": 16,
+   "hpScale": 1.3,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_dragon"
+     }
+    ],
+    [
+     {
+      "id": "super_spark_elemental"
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ]
+   ],
+   "superOf": "5-7"
+  },
+  {
+   "id": "16-8",
+   "world": "super_volcano",
+   "name": "Trono de Obsidiana",
+   "turns": 13,
+   "hpScale": 1.41,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_dragon"
+     }
+    ]
+   ],
+   "board": "cantos",
+   "superOf": "5-8"
+  },
+  {
+   "id": "16-9",
+   "world": "super_volcano",
+   "name": "Ninho do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.3,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_bat_vampire"
+     }
+    ],
+    [
+     {
+      "id": "super_magma_golem",
+      "name": "Super Golem de Magma Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_ent"
+     }
+    ]
+   ],
+   "superOf": "5-9"
+  },
+  {
+   "id": "16-10",
+   "world": "super_volcano",
+   "name": "Revanche: Dragão Rubro",
+   "turns": 21,
+   "hpScale": 1.3,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "lava",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon_green"
+     },
+     {
+      "id": "super_leech"
+     },
+     {
+      "id": "super_dragon"
+     }
+    ],
+    [
+     {
+      "id": "super_red_dragon",
+      "name": "Super Dragão Rubro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "5-10"
+  },
+  {
+   "id": "17-1",
+   "world": "super_castle",
+   "name": "Portões Carmesins",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "intro": "Cristal de Sangue prende a peça (2 golpes) e cresce a cada 3 jogadas sem quebrar nenhum.",
+   "waves": [
+    [
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_dark_elf"
+     },
+     {
+      "id": "super_bat_vampire"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "6-1"
+  },
+  {
+   "id": "17-2",
+   "world": "super_castle",
+   "name": "Galeria de Retratos",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_vampire_female"
+     },
+     {
+      "id": "super_dark_elf"
+     }
+    ]
+   ],
+   "board": "ameias",
+   "hpScale": 1.15,
+   "superOf": "6-2"
+  },
+  {
+   "id": "17-3",
+   "world": "super_castle",
+   "name": "Cripta Real",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_vampire_female"
+     }
+    ],
+    [
+     {
+      "id": "super_vampire_male"
+     },
+     {
+      "id": "super_dark_elf"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "6-3"
+  },
+  {
+   "id": "17-4",
+   "world": "super_castle",
+   "name": "Salão de Baile",
+   "difficulty": "hard",
+   "turns": 13,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_vampire_male"
+     },
+     {
+      "id": "super_vampire_female"
+     },
+     {
+      "id": "super_dark_elf"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "6-4"
+  },
+  {
+   "id": "17-5",
+   "world": "super_castle",
+   "name": "Conde Vampiro",
+   "turns": 18,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_vampire_female"
+     },
+     {
+      "id": "super_dark_elf"
+     },
+     {
+      "id": "super_bat_vampire"
+     }
+    ],
+    [
+     {
+      "id": "super_count_vampire"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "6-5"
+  },
+  {
+   "id": "17-6",
+   "world": "super_castle",
+   "name": "Biblioteca Proibida",
+   "turns": 12,
+   "hpScale": 1.32,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_vampire_male"
+     },
+     {
+      "id": "super_vampire_female"
+     },
+     {
+      "id": "super_orc"
+     }
+    ]
+   ],
+   "board": "torres",
+   "superOf": "6-6"
+  },
+  {
+   "id": "17-7",
+   "world": "super_castle",
+   "name": "Masmorras",
+   "turns": 16,
+   "hpScale": 1.32,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon"
+     },
+     {
+      "id": "super_vampire_male"
+     }
+    ],
+    [
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_lizardman"
+     }
+    ]
+   ],
+   "superOf": "6-7"
+  },
+  {
+   "id": "17-8",
+   "world": "super_castle",
+   "name": "Torre Carmesim",
+   "turns": 14,
+   "hpScale": 1.44,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_vampire_female"
+     },
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_dark_elf"
+     }
+    ]
+   ],
+   "board": "largo",
+   "superOf": "6-8"
+  },
+  {
+   "id": "17-9",
+   "world": "super_castle",
+   "name": "Cripta do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.32,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_bat_vampire"
+     },
+     {
+      "id": "super_spark_elemental"
+     }
+    ],
+    [
+     {
+      "id": "super_vampire_male",
+      "name": "Super Vampiro Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_stone_golem"
+     }
+    ]
+   ],
+   "superOf": "6-9"
+  },
+  {
+   "id": "17-10",
+   "world": "super_castle",
+   "name": "Revanche: Conde Vampiro",
+   "turns": 21,
+   "hpScale": 1.32,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "blood",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_ember"
+     },
+     {
+      "id": "super_dark_elf"
+     }
+    ],
+    [
+     {
+      "id": "super_count_vampire",
+      "name": "Super Conde Vampiro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "board": "ameias",
+   "superOf": "6-10"
+  },
+  {
+   "id": "18-1",
+   "world": "super_peak",
+   "name": "Trilha dos Goblins Verdes",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "intro": "Rocha prende a peça e precisa de 4 golpes. Combine ao lado dela várias vezes.",
+   "waves": [
+    [
+     {
+      "id": "super_goblin_green"
+     },
+     {
+      "id": "super_goblin_green"
+     },
+     {
+      "id": "super_centaur"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "7-1"
+  },
+  {
+   "id": "18-2",
+   "world": "super_peak",
+   "name": "Planície dos Centauros",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_goblin_green"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "7-2"
+  },
+  {
+   "id": "18-3",
+   "world": "super_peak",
+   "name": "Labirinto",
+   "turns": 16,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_minotaur"
+     },
+     {
+      "id": "super_goblin_green"
+     }
+    ],
+    [
+     {
+      "id": "super_minotaur"
+     },
+     {
+      "id": "super_centaur"
+     }
+    ]
+   ],
+   "board": "pico",
+   "hpScale": 1.15,
+   "superOf": "7-3"
+  },
+  {
+   "id": "18-4",
+   "world": "super_peak",
+   "name": "Ninho Duplo",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon_green"
+     },
+     {
+      "id": "super_dragon_blue"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "7-4"
+  },
+  {
+   "id": "18-5",
+   "world": "super_peak",
+   "name": "Rei Minotauro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_dragon_green"
+     },
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_goblin_green"
+     }
+    ],
+    [
+     {
+      "id": "super_minotaur_king"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "7-5"
+  },
+  {
+   "id": "18-6",
+   "world": "super_peak",
+   "name": "Passagem Gelada",
+   "turns": 12,
+   "hpScale": 1.35,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_dragon_blue"
+     },
+     {
+      "id": "super_dragon_blue"
+     },
+     {
+      "id": "super_mummy"
+     }
+    ]
+   ],
+   "board": "escada",
+   "superOf": "7-6"
+  },
+  {
+   "id": "18-7",
+   "world": "super_peak",
+   "name": "Ruínas do Céu",
+   "turns": 16,
+   "hpScale": 1.35,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_sandworm"
+     },
+     {
+      "id": "super_minotaur"
+     }
+    ],
+    [
+     {
+      "id": "super_goblin_green"
+     },
+     {
+      "id": "super_swamp_witch"
+     }
+    ]
+   ],
+   "superOf": "7-7"
+  },
+  {
+   "id": "18-8",
+   "world": "super_peak",
+   "name": "Ninho Alto",
+   "turns": 13,
+   "hpScale": 1.46,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 2
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_djinn"
+     },
+     {
+      "id": "super_minotaur"
+     }
+    ]
+   ],
+   "board": "grande",
+   "superOf": "7-8"
+  },
+  {
+   "id": "18-9",
+   "world": "super_peak",
+   "name": "Cume do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.35,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_minotaur"
+     },
+     {
+      "id": "super_stone_golem"
+     }
+    ],
+    [
+     {
+      "id": "super_minotaur",
+      "name": "Super Minotauro Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_goblin"
+     }
+    ]
+   ],
+   "superOf": "7-9"
+  },
+  {
+   "id": "18-10",
+   "world": "super_peak",
+   "name": "Revanche: Rei Minotauro",
+   "turns": 21,
+   "hpScale": 1.35,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "rock",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_leech"
+     },
+     {
+      "id": "super_naja"
+     },
+     {
+      "id": "super_minotaur"
+     }
+    ],
+    [
+     {
+      "id": "super_minotaur_king",
+      "name": "Super Rei Minotauro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "7-10"
+  },
+  {
+   "id": "19-1",
+   "world": "super_workshop",
+   "name": "Linha de Montagem",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "intro": "Bomba-relógio: a cada 5 jogadas explode e rouba 2 turnos. Destrua a peça para desarmar.",
+   "waves": [
+    [
+     {
+      "id": "super_automaton"
+     },
+     {
+      "id": "super_gnome_engineer"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "8-1"
+  },
+  {
+   "id": "19-2",
+   "world": "super_workshop",
+   "name": "Sala das Torretas",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_turret"
+     },
+     {
+      "id": "super_gnome_engineer"
+     },
+     {
+      "id": "super_turret"
+     }
+    ]
+   ],
+   "board": "engrenagem",
+   "hpScale": 1.15,
+   "superOf": "8-2"
+  },
+  {
+   "id": "19-3",
+   "world": "super_workshop",
+   "name": "Ninho de Aço",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_mech_spider"
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ],
+    [
+     {
+      "id": "super_automaton"
+     },
+     {
+      "id": "super_gnome_engineer"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "8-3"
+  },
+  {
+   "id": "19-4",
+   "world": "super_workshop",
+   "name": "Fornalha Central",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_automaton"
+     },
+     {
+      "id": "super_turret"
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "8-4"
+  },
+  {
+   "id": "19-5",
+   "world": "super_workshop",
+   "name": "Colosso de Ferro",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 2
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_gnome_engineer"
+     },
+     {
+      "id": "super_turret"
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ],
+    [
+     {
+      "id": "super_iron_colossus"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "8-5"
+  },
+  {
+   "id": "19-6",
+   "world": "super_workshop",
+   "name": "Depósito de Peças",
+   "turns": 12,
+   "hpScale": 1.37,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_gnome_engineer"
+     },
+     {
+      "id": "super_automaton"
+     },
+     {
+      "id": "super_vampire_male"
+     }
+    ]
+   ],
+   "board": "estalactites",
+   "superOf": "8-6"
+  },
+  {
+   "id": "19-7",
+   "world": "super_workshop",
+   "name": "Correia Infinita",
+   "turns": 16,
+   "hpScale": 1.37,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ],
+    [
+     {
+      "id": "super_mech_spider"
+     },
+     {
+      "id": "super_ghost"
+     }
+    ]
+   ],
+   "superOf": "8-7"
+  },
+  {
+   "id": "19-8",
+   "world": "super_workshop",
+   "name": "Laboratório Gnomo",
+   "turns": 13,
+   "hpScale": 1.48,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 6
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mech_spider"
+     },
+     {
+      "id": "super_goblin_green"
+     },
+     {
+      "id": "super_mech_spider"
+     }
+    ]
+   ],
+   "board": "largo",
+   "superOf": "8-8"
+  },
+  {
+   "id": "19-9",
+   "world": "super_workshop",
+   "name": "Hangar do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.37,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_turret"
+     },
+     {
+      "id": "super_ember"
+     }
+    ],
+    [
+     {
+      "id": "super_automaton",
+      "name": "Super Autômato Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_demon_minion"
+     }
+    ]
+   ],
+   "superOf": "8-9"
+  },
+  {
+   "id": "19-10",
+   "world": "super_workshop",
+   "name": "Revanche: Colosso de Ferro",
+   "turns": 21,
+   "hpScale": 1.37,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "clock",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_centaur"
+     },
+     {
+      "id": "super_dark_elf"
+     },
+     {
+      "id": "super_gnome_engineer"
+     }
+    ],
+    [
+     {
+      "id": "super_iron_colossus",
+      "name": "Super Colosso de Ferro Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "8-10"
+  },
+  {
+   "id": "20-1",
+   "world": "super_swamp",
+   "name": "Margem Lodosa",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "intro": "Gosma prende a peça e se espalha a cada jogada em que você não limpar nenhuma.",
+   "waves": [
+    [
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_leech"
+     },
+     {
+      "id": "super_giant_frog"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "9-1"
+  },
+  {
+   "id": "20-2",
+   "world": "super_swamp",
+   "name": "Aldeia dos Lagartos",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_lizardman"
+     },
+     {
+      "id": "super_lizardman"
+     },
+     {
+      "id": "super_leech"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "9-2"
+  },
+  {
+   "id": "20-3",
+   "world": "super_swamp",
+   "name": "Cabana da Bruxa",
+   "turns": 13,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_swamp_witch"
+     },
+     {
+      "id": "super_giant_frog"
+     }
+    ]
+   ],
+   "board": "diamante",
+   "hpScale": 1.15,
+   "superOf": "9-3"
+  },
+  {
+   "id": "20-4",
+   "world": "super_swamp",
+   "name": "Rio dos Crocodilos",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_crocodile"
+     },
+     {
+      "id": "super_leech"
+     }
+    ],
+    [
+     {
+      "id": "super_crocodile"
+     },
+     {
+      "id": "super_lizardman"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "9-4"
+  },
+  {
+   "id": "20-5",
+   "world": "super_swamp",
+   "name": "Hidra",
+   "turns": 19,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_swamp_witch"
+     },
+     {
+      "id": "super_crocodile"
+     },
+     {
+      "id": "super_giant_frog"
+     }
+    ],
+    [
+     {
+      "id": "super_hydra"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "9-5"
+  },
+  {
+   "id": "20-6",
+   "world": "super_swamp",
+   "name": "Névoa Verde",
+   "turns": 12,
+   "hpScale": 1.39,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_leech"
+     },
+     {
+      "id": "super_leech"
+     },
+     {
+      "id": "super_carnivorous_plant"
+     }
+    ]
+   ],
+   "board": "pocas",
+   "superOf": "9-6"
+  },
+  {
+   "id": "20-7",
+   "world": "super_swamp",
+   "name": "Ilhas Flutuantes",
+   "turns": 16,
+   "hpScale": 1.39,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton_archer"
+     },
+     {
+      "id": "super_crocodile"
+     }
+    ],
+    [
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ]
+   ],
+   "superOf": "9-7"
+  },
+  {
+   "id": "20-8",
+   "world": "super_swamp",
+   "name": "Raízes Afogadas",
+   "turns": 13,
+   "hpScale": 1.51,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_giant_frog"
+     },
+     {
+      "id": "super_ghost"
+     },
+     {
+      "id": "super_swamp_witch"
+     }
+    ]
+   ],
+   "board": "grande",
+   "superOf": "9-8"
+  },
+  {
+   "id": "20-9",
+   "world": "super_swamp",
+   "name": "Lagoa do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.39,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_lizardman"
+     },
+     {
+      "id": "super_ghost"
+     }
+    ],
+    [
+     {
+      "id": "super_crocodile",
+      "name": "Super Crocodilo Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ]
+   ],
+   "superOf": "9-9"
+  },
+  {
+   "id": "20-10",
+   "world": "super_swamp",
+   "name": "Revanche: Hidra",
+   "turns": 21,
+   "hpScale": 1.39,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "goo",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_zombie"
+     },
+     {
+      "id": "super_skeleton"
+     },
+     {
+      "id": "super_giant_frog"
+     }
+    ],
+    [
+     {
+      "id": "super_hydra",
+      "name": "Super Hidra Furiosa",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "9-10"
+  },
+  {
+   "id": "21-1",
+   "world": "super_desert",
+   "name": "Dunas Vermelhas",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "intro": "Areia Movediça prende a peça (2 golpes) e avança a cada 2 jogadas sem limpar nenhuma.",
+   "waves": [
+    [
+     {
+      "id": "super_giant_scorpion"
+     },
+     {
+      "id": "super_naja"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "10-1"
+  },
+  {
+   "id": "21-2",
+   "world": "super_desert",
+   "name": "Tumba Esquecida",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_naja"
+     }
+    ]
+   ],
+   "board": "piramide",
+   "hpScale": 1.15,
+   "superOf": "10-2"
+  },
+  {
+   "id": "21-3",
+   "world": "super_desert",
+   "name": "Mar de Areia",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 3,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_sandworm"
+     },
+     {
+      "id": "super_giant_scorpion"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "10-3"
+  },
+  {
+   "id": "21-4",
+   "world": "super_desert",
+   "name": "Oásis Encantado",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_djinn"
+     },
+     {
+      "id": "super_naja"
+     }
+    ],
+    [
+     {
+      "id": "super_djinn"
+     },
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_giant_scorpion"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "10-4"
+  },
+  {
+   "id": "21-5",
+   "world": "super_desert",
+   "name": "Esfinge",
+   "turns": 20,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_sandworm"
+     },
+     {
+      "id": "super_djinn"
+     }
+    ],
+    [
+     {
+      "id": "super_sphinx"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "10-5"
+  },
+  {
+   "id": "21-6",
+   "world": "super_desert",
+   "name": "Cânion Seco",
+   "turns": 13,
+   "hpScale": 1.41,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_giant_scorpion"
+     },
+     {
+      "id": "super_giant_scorpion"
+     },
+     {
+      "id": "super_mushroom"
+     }
+    ]
+   ],
+   "board": "ampulheta",
+   "superOf": "10-6"
+  },
+  {
+   "id": "21-7",
+   "world": "super_desert",
+   "name": "Pirâmide Menor",
+   "turns": 16,
+   "hpScale": 1.41,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_goblin_green"
+     },
+     {
+      "id": "super_djinn"
+     }
+    ],
+    [
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_magma_golem"
+     }
+    ]
+   ],
+   "superOf": "10-7"
+  },
+  {
+   "id": "21-8",
+   "world": "super_desert",
+   "name": "Tempestade de Areia",
+   "turns": 13,
+   "hpScale": 1.53,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_djinn"
+     },
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_naja"
+     }
+    ]
+   ],
+   "board": "cantos",
+   "superOf": "10-8"
+  },
+  {
+   "id": "21-9",
+   "world": "super_desert",
+   "name": "Templo do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.41,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_mummy"
+     },
+     {
+      "id": "super_spider"
+     }
+    ],
+    [
+     {
+      "id": "super_sandworm",
+      "name": "Super Verme da Areia Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_wolf"
+     }
+    ]
+   ],
+   "superOf": "10-9"
+  },
+  {
+   "id": "21-10",
+   "world": "super_desert",
+   "name": "Revanche: Esfinge",
+   "turns": 21,
+   "hpScale": 1.41,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "sand",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_wolf"
+     },
+     {
+      "id": "super_goblin"
+     },
+     {
+      "id": "super_djinn"
+     }
+    ],
+    [
+     {
+      "id": "super_sphinx",
+      "name": "Super Esfinge Furiosa",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "superOf": "10-10"
+  },
+  {
+   "id": "22-1",
+   "world": "super_coast",
+   "name": "Praia dos Destroços",
+   "turns": 11,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "intro": "Coral prende a peça, precisa de 3 golpes e cresce a cada 4 jogadas sem quebrar nenhum.",
+   "waves": [
+    [
+     {
+      "id": "super_giant_crab"
+     },
+     {
+      "id": "super_jellyfish"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "11-1"
+  },
+  {
+   "id": "22-2",
+   "world": "super_coast",
+   "name": "Navio Fantasma",
+   "turns": 12,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton_pirate"
+     },
+     {
+      "id": "super_skeleton_pirate"
+     },
+     {
+      "id": "super_jellyfish"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "11-2"
+  },
+  {
+   "id": "22-3",
+   "world": "super_coast",
+   "name": "Recife Elétrico",
+   "turns": 15,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_electric_eel"
+     },
+     {
+      "id": "super_giant_crab"
+     }
+    ]
+   ],
+   "board": "grande",
+   "hpScale": 1.15,
+   "superOf": "11-3"
+  },
+  {
+   "id": "22-4",
+   "world": "super_coast",
+   "name": "Palácio Submerso",
+   "difficulty": "hard",
+   "turns": 13,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 5
+    }
+   ],
+   "waveBonusTurns": 2,
+   "waves": [
+    [
+     {
+      "id": "super_triton"
+     },
+     {
+      "id": "super_electric_eel"
+     }
+    ],
+    [
+     {
+      "id": "super_triton"
+     },
+     {
+      "id": "super_skeleton_pirate"
+     },
+     {
+      "id": "super_jellyfish"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "11-4"
+  },
+  {
+   "id": "22-5",
+   "world": "super_coast",
+   "name": "Kraken",
+   "turns": 20,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waveBonusTurns": 3,
+   "boss": true,
+   "waves": [
+    [
+     {
+      "id": "super_skeleton_pirate"
+     },
+     {
+      "id": "super_triton"
+     },
+     {
+      "id": "super_giant_crab"
+     }
+    ],
+    [
+     {
+      "id": "super_kraken"
+     }
+    ]
+   ],
+   "hpScale": 1.15,
+   "superOf": "11-5"
+  },
+  {
+   "id": "22-6",
+   "world": "super_coast",
+   "name": "Enseada Sombria",
+   "turns": 15,
+   "hpScale": 1.44,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_skeleton_pirate"
+     },
+     {
+      "id": "super_triton"
+     },
+     {
+      "id": "super_giant_frog"
+     }
+    ]
+   ],
+   "board": "ilhas",
+   "superOf": "11-6"
+  },
+  {
+   "id": "22-7",
+   "world": "super_coast",
+   "name": "Tesouro Afundado",
+   "turns": 16,
+   "hpScale": 1.44,
+   "waveBonusTurns": 2,
+   "goal": {
+    "type": "collect",
+    "count": 2,
+    "onBoard": 2
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_orc"
+     },
+     {
+      "id": "super_electric_eel"
+     }
+    ],
+    [
+     {
+      "id": "super_jellyfish"
+     },
+     {
+      "id": "super_leech"
+     }
+    ]
+   ],
+   "superOf": "11-7"
+  },
+  {
+   "id": "22-8",
+   "world": "super_coast",
+   "name": "Farol Quebrado",
+   "turns": 13,
+   "hpScale": 1.55,
+   "goal": {
+    "type": "obstacles"
+   },
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 3
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_electric_eel"
+     },
+     {
+      "id": "super_sandworm"
+     },
+     {
+      "id": "super_jellyfish"
+     }
+    ]
+   ],
+   "board": "diamante",
+   "superOf": "11-8"
+  },
+  {
+   "id": "22-9",
+   "world": "super_coast",
+   "name": "Gruta do Alfa",
+   "difficulty": "superhard",
+   "turns": 16,
+   "hpScale": 1.44,
+   "waveBonusTurns": 3,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 4
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_giant_crab"
+     },
+     {
+      "id": "super_ember"
+     }
+    ],
+    [
+     {
+      "id": "super_giant_crab",
+      "name": "Super Caranguejo Gigante Alfa",
+      "hpMul": 1.8
+     },
+     {
+      "id": "super_skeleton"
+     }
+    ]
+   ],
+   "superOf": "11-9"
+  },
+  {
+   "id": "22-10",
+   "world": "super_coast",
+   "name": "Revanche: Kraken",
+   "turns": 21,
+   "hpScale": 1.44,
+   "waveBonusTurns": 3,
+   "boss": true,
+   "obstacles": [
+    {
+     "type": "coral",
+     "count": 5
+    }
+   ],
+   "waves": [
+    [
+     {
+      "id": "super_spider"
+     },
+     {
+      "id": "super_lizardman"
+     },
+     {
+      "id": "super_triton"
+     }
+    ],
+    [
+     {
+      "id": "super_kraken",
+      "name": "Super Kraken Furioso",
+      "hpMul": 1.3
+     }
+    ]
+   ],
+   "board": "largo",
+   "superOf": "11-10"
+  }
+ ],
+ "endless": {
+  "seed": 20261015,
+  "pool": [
+   "goblin",
+   "ember",
+   "golem",
+   "wolf",
+   "spider",
+   "mushroom",
+   "slime",
+   "carnivorous_plant",
+   "ent",
+   "skeleton",
+   "skeleton_archer",
+   "zombie",
+   "bat",
+   "ghost",
+   "shadow_elemental",
+   "skeleton_knight",
+   "bandit",
+   "orc",
+   "mimic",
+   "stone_golem",
+   "demon_minion",
+   "spark_elemental",
+   "dragon",
+   "magma_golem",
+   "goblin_shaman",
+   "frost_wisp",
+   "bat_vampire",
+   "vampire_female",
+   "vampire_male",
+   "dark_elf",
+   "goblin_green",
+   "centaur",
+   "minotaur",
+   "dragon_green",
+   "dragon_blue",
+   "automaton",
+   "gnome_engineer",
+   "turret",
+   "mech_spider",
+   "giant_frog",
+   "lizardman",
+   "leech",
+   "swamp_witch",
+   "crocodile",
+   "giant_scorpion",
+   "mummy",
+   "naja",
+   "sandworm",
+   "djinn",
+   "giant_crab",
+   "electric_eel",
+   "jellyfish",
+   "skeleton_pirate",
+   "triton",
+   "super_goblin",
+   "super_wolf",
+   "super_slime",
+   "super_skeleton",
+   "super_bat",
+   "super_skeleton_knight",
+   "super_mimic",
+   "super_spark_elemental",
+   "super_goblin_shaman",
+   "super_vampire_female",
+   "super_goblin_green",
+   "super_dragon_green",
+   "super_gnome_engineer",
+   "super_giant_frog",
+   "super_swamp_witch",
+   "super_mummy",
+   "super_djinn",
+   "super_jellyfish"
+  ],
+  "bossPool": [
+   "golem_ancient",
+   "ent_elder",
+   "bone_king",
+   "orc_warlord",
+   "red_dragon",
+   "count_vampire",
+   "minotaur_king",
+   "iron_colossus",
+   "hydra",
+   "sphinx",
+   "kraken",
+   "super_golem_ancient",
+   "super_ent_elder",
+   "super_bone_king",
+   "super_orc_warlord",
+   "super_red_dragon",
+   "super_count_vampire",
+   "super_minotaur_king",
+   "super_iron_colossus",
+   "super_hydra",
+   "super_sphinx",
+   "super_kraken"
+  ],
+  "bossEvery": 5,
+  "hpGrowth": 0.06,
+  "baseTurns": 5,
+  "turnsPerWave": 5,
+  "bossExtraTurns": 5,
+  "waveBonusTurns": 2,
+  "obstacleByWorld": {
+   "cave": "ice",
+   "forest": "roots",
+   "crypt": "curse",
+   "road": "chains",
+   "volcano": "lava",
+   "castle": "blood",
+   "peak": "rock",
+   "workshop": "clock",
+   "swamp": "goo",
+   "desert": "sand",
+   "coast": "coral"
+  },
+  "names": [
+   "Ruínas Esquecidas",
+   "Abismo Ecoante",
+   "Ponte Partida",
+   "Cripta Rúnica",
+   "Salão de Cristal",
+   "Pântano Turvo",
+   "Torre Caída"
+  ],
+  "bossNames": [
+   "Guardião do Abismo",
+   "Rei Sem Coroa",
+   "Fúria Primordial"
+  ]
+ },
+ "enemies": {
+  "goblin": {
+   "name": "Goblin",
+   "art": "goblin",
+   "hp": 140,
+   "weak": [
+    "bolt"
+   ],
+   "resist": []
+  },
+  "golem": {
+   "name": "Golem de Gelo",
+   "art": "golem",
+   "hp": 240,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "ember": {
+   "name": "Brasa Viva",
+   "art": "ember",
+   "hp": 170,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "wolf": {
+   "name": "Lobo",
+   "art": "wolf",
+   "hp": 150,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "spider": {
+   "name": "Aranha",
+   "art": "spider",
+   "hp": 130,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "mushroom": {
+   "name": "Cogumelo",
+   "art": "mushroom",
+   "hp": 110,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "slime": {
+   "name": "Slime",
+   "art": "slime",
+   "hp": 120,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "carnivorous_plant": {
+   "name": "Planta Carnívora",
+   "art": "carnivorous_plant",
+   "hp": 180,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "ent": {
+   "name": "Ent",
+   "art": "ent",
+   "hp": 260,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt",
+    "ice"
+   ]
+  },
+  "skeleton": {
+   "name": "Esqueleto",
+   "art": "skeleton",
+   "hp": 150,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "skeleton_archer": {
+   "name": "Esqueleto Arqueiro",
+   "art": "skeleton_archer",
+   "hp": 130,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "zombie": {
+   "name": "Zumbi",
+   "art": "zombie",
+   "hp": 170,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "bat": {
+   "name": "Morcego",
+   "art": "bat",
+   "hp": 100,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "ghost": {
+   "name": "Fantasma",
+   "art": "ghost",
+   "hp": 140,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "shadow_elemental": {
+   "name": "Elemental da Sombra",
+   "art": "shadow_elemental",
+   "hp": 200,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ]
+  },
+  "skeleton_knight": {
+   "name": "Cavaleiro Esqueleto",
+   "art": "skeleton_knight",
+   "hp": 260,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ]
+  },
+  "bandit": {
+   "name": "Bandido",
+   "art": "bandit",
+   "hp": 150,
+   "weak": [
+    "bolt"
+   ],
+   "resist": []
+  },
+  "orc": {
+   "name": "Orc",
+   "art": "orc",
+   "hp": 210,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "mimic": {
+   "name": "Mímico",
+   "art": "mimic",
+   "hp": 220,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "stone_golem": {
+   "name": "Golem de Pedra",
+   "art": "stone_golem",
+   "hp": 300,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt",
+    "fire"
+   ]
+  },
+  "demon_minion": {
+   "name": "Lacaio Demônio",
+   "art": "demon_minion",
+   "hp": 190,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "spark_elemental": {
+   "name": "Elemental Elétrico",
+   "art": "spark_elemental",
+   "hp": 180,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "dragon": {
+   "name": "Dragão Pequeno",
+   "art": "dragon",
+   "hp": 240,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "magma_golem": {
+   "name": "Golem de Magma",
+   "art": "golem",
+   "tint": "magma",
+   "hp": 280,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "bat_vampire": {
+   "name": "Morcego Vampiro",
+   "art": "bat_vampire",
+   "hp": 120,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "vampire_female": {
+   "name": "Vampira",
+   "art": "vampire_female",
+   "hp": 190,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "vampire_male": {
+   "name": "Vampiro",
+   "art": "vampire_male",
+   "hp": 220,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "dark_elf": {
+   "name": "Elfa Sombria",
+   "art": "dark_elf",
+   "hp": 200,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "goblin_green": {
+   "name": "Goblin Verde",
+   "art": "goblin_green",
+   "hp": 150,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "centaur": {
+   "name": "Centauro Arqueiro",
+   "art": "centaur",
+   "hp": 200,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "minotaur": {
+   "name": "Minotauro",
+   "art": "minotaur",
+   "hp": 280,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "dragon_green": {
+   "name": "Dragão Verde",
+   "art": "dragon_green",
+   "hp": 260,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "dragon_blue": {
+   "name": "Dragão Azul",
+   "art": "dragon_blue",
+   "hp": 260,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "automaton": {
+   "name": "Autômato",
+   "art": "automaton",
+   "hp": 230,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "gnome_engineer": {
+   "name": "Gnomo Engenheiro",
+   "art": "gnome_engineer",
+   "hp": 160,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "turret": {
+   "name": "Torreta",
+   "art": "turret",
+   "hp": 200,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "mech_spider": {
+   "name": "Aranha Mecânica",
+   "art": "mech_spider",
+   "hp": 190,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "giant_frog": {
+   "name": "Sapo Gigante",
+   "art": "giant_frog",
+   "hp": 170,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "lizardman": {
+   "name": "Homem-Lagarto",
+   "art": "lizardman",
+   "hp": 200,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "leech": {
+   "name": "Sanguessuga",
+   "art": "leech",
+   "hp": 140,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "swamp_witch": {
+   "name": "Bruxa do Pântano",
+   "art": "swamp_witch",
+   "hp": 180,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "crocodile": {
+   "name": "Crocodilo",
+   "art": "crocodile",
+   "hp": 240,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "giant_scorpion": {
+   "name": "Escorpião Gigante",
+   "art": "giant_scorpion",
+   "hp": 190,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "mummy": {
+   "name": "Múmia",
+   "art": "mummy",
+   "hp": 200,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "naja": {
+   "name": "Serpente Naja",
+   "art": "naja",
+   "hp": 170,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "sandworm": {
+   "name": "Verme da Areia",
+   "art": "sandworm",
+   "hp": 260,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "djinn": {
+   "name": "Djinn",
+   "art": "djinn",
+   "hp": 210,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "giant_crab": {
+   "name": "Caranguejo Gigante",
+   "art": "giant_crab",
+   "hp": 230,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ]
+  },
+  "electric_eel": {
+   "name": "Enguia Elétrica",
+   "art": "electric_eel",
+   "hp": 170,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "jellyfish": {
+   "name": "Água-viva Abissal",
+   "art": "jellyfish",
+   "hp": 150,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "skeleton_pirate": {
+   "name": "Pirata Esqueleto",
+   "art": "skeleton_pirate",
+   "hp": 190,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "triton": {
+   "name": "Tritão",
+   "art": "triton",
+   "hp": 210,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "goblin_shaman": {
+   "name": "Goblin Xamã",
+   "art": "goblin",
+   "tint": "venom",
+   "hp": 180,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ]
+  },
+  "frost_wisp": {
+   "name": "Chama Fria",
+   "art": "ember",
+   "tint": "frost",
+   "hp": 180,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ]
+  },
+  "golem_ancient": {
+   "name": "Golem Ancião",
+   "art": "golem",
+   "scale": 1.45,
+   "boss": true,
+   "hp": 360,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 4,
+    "steal": 0,
+    "place": {
+     "type": "ice",
+     "count": 3
+    }
+   }
+  },
+  "ent_elder": {
+   "name": "Ent Ancestral",
+   "art": "ent",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 400,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt",
+    "ice"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "roots",
+     "count": 2
+    }
+   }
+  },
+  "bone_king": {
+   "name": "Rei dos Ossos",
+   "art": "skeleton_knight",
+   "tint": "gold",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 420,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "curse",
+     "count": 2
+    }
+   }
+  },
+  "orc_warlord": {
+   "name": "Chefe Orc",
+   "art": "orc",
+   "scale": 1.55,
+   "boss": true,
+   "hp": 450,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "chains",
+     "count": 2
+    }
+   }
+  },
+  "count_vampire": {
+   "name": "Conde Vampiro",
+   "art": "vampire_male",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 480,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "blood",
+     "count": 2
+    }
+   }
+  },
+  "minotaur_king": {
+   "name": "Rei Minotauro",
+   "art": "minotaur",
+   "tint": "gold",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 520,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "rock",
+     "count": 2
+    }
+   }
+  },
+  "iron_colossus": {
+   "name": "Colosso de Ferro",
+   "art": "iron_colossus",
+   "scale": 1.2,
+   "boss": true,
+   "hp": 560,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire",
+    "ice"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "clock",
+     "count": 1
+    }
+   }
+  },
+  "hydra": {
+   "name": "Hidra",
+   "art": "hydra",
+   "scale": 1.05,
+   "boss": true,
+   "hp": 600,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "goo",
+     "count": 3
+    }
+   }
+  },
+  "sphinx": {
+   "name": "Esfinge",
+   "art": "sphinx",
+   "scale": 1.25,
+   "boss": true,
+   "hp": 620,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "sand",
+     "count": 2
+    }
+   }
+  },
+  "kraken": {
+   "name": "Kraken",
+   "art": "kraken",
+   "scale": 1.05,
+   "boss": true,
+   "hp": 650,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "coral",
+     "count": 2
+    }
+   }
+  },
+  "red_dragon": {
+   "name": "Dragão Rubro",
+   "art": "dragon",
+   "tint": "inferno",
+   "scale": 1.6,
+   "boss": true,
+   "hp": 500,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "lava",
+     "count": 2
+    }
+   }
+  },
+  "super_goblin": {
+   "name": "Super Goblin",
+   "art": "goblin",
+   "hp": 175,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "goblin"
+  },
+  "super_golem": {
+   "name": "Super Golem de Gelo",
+   "art": "golem",
+   "hp": 300,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "golem"
+  },
+  "super_ember": {
+   "name": "Super Brasa Viva",
+   "art": "ember",
+   "hp": 213,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "ember"
+  },
+  "super_wolf": {
+   "name": "Super Lobo",
+   "art": "wolf",
+   "hp": 188,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "wolf"
+  },
+  "super_spider": {
+   "name": "Super Aranha",
+   "art": "spider",
+   "hp": 163,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "spider"
+  },
+  "super_mushroom": {
+   "name": "Super Cogumelo",
+   "art": "mushroom",
+   "hp": 138,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "mushroom"
+  },
+  "super_slime": {
+   "name": "Super Slime",
+   "art": "slime",
+   "hp": 150,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "slime"
+  },
+  "super_carnivorous_plant": {
+   "name": "Super Planta Carnívora",
+   "art": "carnivorous_plant",
+   "hp": 225,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "carnivorous_plant"
+  },
+  "super_ent": {
+   "name": "Super Ent",
+   "art": "ent",
+   "hp": 325,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt",
+    "ice"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "ent"
+  },
+  "super_skeleton": {
+   "name": "Super Esqueleto",
+   "art": "skeleton",
+   "hp": 188,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "skeleton"
+  },
+  "super_skeleton_archer": {
+   "name": "Super Esqueleto Arqueiro",
+   "art": "skeleton_archer",
+   "hp": 163,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "skeleton_archer"
+  },
+  "super_zombie": {
+   "name": "Super Zumbi",
+   "art": "zombie",
+   "hp": 213,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "zombie"
+  },
+  "super_bat": {
+   "name": "Super Morcego",
+   "art": "bat",
+   "hp": 125,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "bat"
+  },
+  "super_ghost": {
+   "name": "Super Fantasma",
+   "art": "ghost",
+   "hp": 175,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "ghost"
+  },
+  "super_shadow_elemental": {
+   "name": "Super Elemental da Sombra",
+   "art": "shadow_elemental",
+   "hp": 250,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "shadow_elemental"
+  },
+  "super_skeleton_knight": {
+   "name": "Super Cavaleiro Esqueleto",
+   "art": "skeleton_knight",
+   "hp": 325,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "skeleton_knight"
+  },
+  "super_bandit": {
+   "name": "Super Bandido",
+   "art": "bandit",
+   "hp": 188,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "bandit"
+  },
+  "super_orc": {
+   "name": "Super Orc",
+   "art": "orc",
+   "hp": 263,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "orc"
+  },
+  "super_mimic": {
+   "name": "Super Mímico",
+   "art": "mimic",
+   "hp": 275,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "mimic"
+  },
+  "super_stone_golem": {
+   "name": "Super Golem de Pedra",
+   "art": "stone_golem",
+   "hp": 375,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt",
+    "fire"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "stone_golem"
+  },
+  "super_demon_minion": {
+   "name": "Super Lacaio Demônio",
+   "art": "demon_minion",
+   "hp": 238,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "demon_minion"
+  },
+  "super_spark_elemental": {
+   "name": "Super Elemental Elétrico",
+   "art": "spark_elemental",
+   "hp": 225,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "spark_elemental"
+  },
+  "super_dragon": {
+   "name": "Super Dragão Pequeno",
+   "art": "dragon",
+   "hp": 300,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "dragon"
+  },
+  "super_magma_golem": {
+   "name": "Super Golem de Magma",
+   "art": "golem",
+   "tint": "magma",
+   "hp": 350,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "magma_golem"
+  },
+  "super_bat_vampire": {
+   "name": "Super Morcego Vampiro",
+   "art": "bat_vampire",
+   "hp": 150,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "bat_vampire"
+  },
+  "super_vampire_female": {
+   "name": "Super Vampira",
+   "art": "vampire_female",
+   "hp": 238,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "vampire_female"
+  },
+  "super_vampire_male": {
+   "name": "Super Vampiro",
+   "art": "vampire_male",
+   "hp": 275,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "vampire_male"
+  },
+  "super_dark_elf": {
+   "name": "Super Elfa Sombria",
+   "art": "dark_elf",
+   "hp": 250,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "dark_elf"
+  },
+  "super_goblin_green": {
+   "name": "Super Goblin Verde",
+   "art": "goblin_green",
+   "hp": 188,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "goblin_green"
+  },
+  "super_centaur": {
+   "name": "Super Centauro Arqueiro",
+   "art": "centaur",
+   "hp": 250,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "centaur"
+  },
+  "super_minotaur": {
+   "name": "Super Minotauro",
+   "art": "minotaur",
+   "hp": 350,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "minotaur"
+  },
+  "super_dragon_green": {
+   "name": "Super Dragão Verde",
+   "art": "dragon_green",
+   "hp": 325,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "dragon_green"
+  },
+  "super_dragon_blue": {
+   "name": "Super Dragão Azul",
+   "art": "dragon_blue",
+   "hp": 325,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "dragon_blue"
+  },
+  "super_automaton": {
+   "name": "Super Autômato",
+   "art": "automaton",
+   "hp": 288,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "automaton"
+  },
+  "super_gnome_engineer": {
+   "name": "Super Gnomo Engenheiro",
+   "art": "gnome_engineer",
+   "hp": 200,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "gnome_engineer"
+  },
+  "super_turret": {
+   "name": "Super Torreta",
+   "art": "turret",
+   "hp": 250,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "turret"
+  },
+  "super_mech_spider": {
+   "name": "Super Aranha Mecânica",
+   "art": "mech_spider",
+   "hp": 238,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "mech_spider"
+  },
+  "super_giant_frog": {
+   "name": "Super Sapo Gigante",
+   "art": "giant_frog",
+   "hp": 213,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "giant_frog"
+  },
+  "super_lizardman": {
+   "name": "Super Homem-Lagarto",
+   "art": "lizardman",
+   "hp": 250,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "lizardman"
+  },
+  "super_leech": {
+   "name": "Super Sanguessuga",
+   "art": "leech",
+   "hp": 175,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "leech"
+  },
+  "super_swamp_witch": {
+   "name": "Super Bruxa do Pântano",
+   "art": "swamp_witch",
+   "hp": 225,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "swamp_witch"
+  },
+  "super_crocodile": {
+   "name": "Super Crocodilo",
+   "art": "crocodile",
+   "hp": 300,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "crocodile"
+  },
+  "super_giant_scorpion": {
+   "name": "Super Escorpião Gigante",
+   "art": "giant_scorpion",
+   "hp": 238,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "giant_scorpion"
+  },
+  "super_mummy": {
+   "name": "Super Múmia",
+   "art": "mummy",
+   "hp": 250,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "mummy"
+  },
+  "super_naja": {
+   "name": "Super Serpente Naja",
+   "art": "naja",
+   "hp": 213,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "naja"
+  },
+  "super_sandworm": {
+   "name": "Super Verme da Areia",
+   "art": "sandworm",
+   "hp": 325,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "sandworm"
+  },
+  "super_djinn": {
+   "name": "Super Djinn",
+   "art": "djinn",
+   "hp": 263,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "djinn"
+  },
+  "super_giant_crab": {
+   "name": "Super Caranguejo Gigante",
+   "art": "giant_crab",
+   "hp": 288,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "giant_crab"
+  },
+  "super_electric_eel": {
+   "name": "Super Enguia Elétrica",
+   "art": "electric_eel",
+   "hp": 213,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "electric_eel"
+  },
+  "super_jellyfish": {
+   "name": "Super Água-viva Abissal",
+   "art": "jellyfish",
+   "hp": 188,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "jellyfish"
+  },
+  "super_skeleton_pirate": {
+   "name": "Super Pirata Esqueleto",
+   "art": "skeleton_pirate",
+   "hp": 238,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "skeleton_pirate"
+  },
+  "super_triton": {
+   "name": "Super Tritão",
+   "art": "triton",
+   "hp": 263,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "triton"
+  },
+  "super_goblin_shaman": {
+   "name": "Super Goblin Xamã",
+   "art": "goblin",
+   "tint": "venom",
+   "hp": 225,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "bolt"
+   ],
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "goblin_shaman"
+  },
+  "super_frost_wisp": {
+   "name": "Super Chama Fria",
+   "art": "ember",
+   "tint": "frost",
+   "hp": 225,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice"
+   ],
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "frost_wisp"
+  },
+  "super_golem_ancient": {
+   "name": "Super Golem Ancião",
+   "art": "golem",
+   "scale": 1.45,
+   "boss": true,
+   "hp": 450,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 4,
+    "steal": 0,
+    "place": {
+     "type": "ice",
+     "count": 3
+    }
+   },
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "golem_ancient"
+  },
+  "super_ent_elder": {
+   "name": "Super Ent Ancestral",
+   "art": "ent",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 500,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "bolt",
+    "ice"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "roots",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "ent_elder"
+  },
+  "super_bone_king": {
+   "name": "Super Rei dos Ossos",
+   "art": "skeleton_knight",
+   "tint": "gold",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 525,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "curse",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "bone_king"
+  },
+  "super_orc_warlord": {
+   "name": "Super Chefe Orc",
+   "art": "orc",
+   "scale": 1.55,
+   "boss": true,
+   "hp": 563,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "chains",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "orc_warlord"
+  },
+  "super_count_vampire": {
+   "name": "Super Conde Vampiro",
+   "art": "vampire_male",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 600,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "blood",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "count_vampire"
+  },
+  "super_minotaur_king": {
+   "name": "Super Rei Minotauro",
+   "art": "minotaur",
+   "tint": "gold",
+   "scale": 1.5,
+   "boss": true,
+   "hp": 650,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "rock",
+     "count": 2
+    }
+   },
+   "palette": "invert(.85) hue-rotate(180deg) saturate(1.3) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "minotaur_king"
+  },
+  "super_iron_colossus": {
+   "name": "Super Colosso de Ferro",
+   "art": "iron_colossus",
+   "scale": 1.2,
+   "boss": true,
+   "hp": 700,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "fire",
+    "ice"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "clock",
+     "count": 1
+    }
+   },
+   "palette": "hue-rotate(150deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "iron_colossus"
+  },
+  "super_hydra": {
+   "name": "Super Hidra",
+   "art": "hydra",
+   "scale": 1.05,
+   "boss": true,
+   "hp": 750,
+   "weak": [
+    "fire"
+   ],
+   "resist": [
+    "ice",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "goo",
+     "count": 3
+    }
+   },
+   "palette": "hue-rotate(210deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "hydra"
+  },
+  "super_sphinx": {
+   "name": "Super Esfinge",
+   "art": "sphinx",
+   "scale": 1.25,
+   "boss": true,
+   "hp": 775,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "sand",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(270deg) saturate(1.4) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "sphinx"
+  },
+  "super_kraken": {
+   "name": "Super Kraken",
+   "art": "kraken",
+   "scale": 1.05,
+   "boss": true,
+   "hp": 813,
+   "weak": [
+    "bolt"
+   ],
+   "resist": [
+    "ice",
+    "fire"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "coral",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(95deg) saturate(1.5) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "kraken"
+  },
+  "super_red_dragon": {
+   "name": "Super Dragão Rubro",
+   "art": "dragon",
+   "tint": "inferno",
+   "scale": 1.6,
+   "boss": true,
+   "hp": 625,
+   "weak": [
+    "ice"
+   ],
+   "resist": [
+    "fire",
+    "bolt"
+   ],
+   "attack": {
+    "every": 3,
+    "steal": 0,
+    "place": {
+     "type": "lava",
+     "count": 2
+    }
+   },
+   "palette": "hue-rotate(320deg) saturate(1.6) brightness(1.05) drop-shadow(0 0 .35em rgba(255, 215, 110, .55))",
+   "superOf": "red_dragon"
+  }
+ },
+ "obstacles": {
+  "ice": {
+   "name": "Gelo",
+   "layer": "cover",
+   "hp": 2,
+   "locks": true,
+   "spreadEvery": 0,
+   "desc": "prende a peça; precisa de 2 golpes"
+  },
+  "roots": {
+   "name": "Raízes",
+   "layer": "cover",
+   "hp": 1,
+   "locks": true,
+   "spreadEvery": 2,
+   "desc": "prendem a peça e crescem a cada 2 jogadas sem quebrar nenhuma"
+  },
+  "curse": {
+   "name": "Maldição",
+   "layer": "curse",
+   "timer": 4,
+   "steal": 1,
+   "desc": "ao zerar o contador, rouba 1 turno; destrua a peça para quebrar"
+  },
+  "chains": {
+   "name": "Correntes",
+   "layer": "cover",
+   "hp": 3,
+   "locks": true,
+   "spreadEvery": 0,
+   "desc": "prendem a peça e precisam de 3 golpes"
+  },
+  "lava": {
+   "name": "Lava",
+   "layer": "cover",
+   "hp": 2,
+   "locks": true,
+   "spreadEvery": 1,
+   "desc": "prende a peça (2 golpes) e cresce a cada jogada sem apagar nenhuma"
+  },
+  "blood": {
+   "name": "Cristal de Sangue",
+   "layer": "cover",
+   "hp": 2,
+   "locks": true,
+   "spreadEvery": 3,
+   "desc": "prende a peça (2 golpes) e cresce a cada 3 jogadas sem quebrar nenhum"
+  },
+  "rock": {
+   "name": "Rocha",
+   "layer": "cover",
+   "hp": 4,
+   "locks": true,
+   "spreadEvery": 0,
+   "desc": "prende a peça e precisa de 4 golpes"
+  },
+  "clock": {
+   "name": "Bomba-relógio",
+   "layer": "curse",
+   "timer": 5,
+   "steal": 2,
+   "desc": "a cada 5 jogadas explode e rouba 2 turnos; destrua a peça para desarmar"
+  },
+  "goo": {
+   "name": "Gosma",
+   "layer": "cover",
+   "hp": 1,
+   "locks": true,
+   "spreadEvery": 1,
+   "desc": "prende a peça e se espalha a cada jogada sem limpar nenhuma"
+  },
+  "coral": {
+   "name": "Coral",
+   "layer": "cover",
+   "hp": 3,
+   "locks": true,
+   "spreadEvery": 4,
+   "desc": "prende a peça (3 golpes) e cresce a cada 4 jogadas sem quebrar nenhum"
+  },
+  "sand": {
+   "name": "Areia Movediça",
+   "layer": "cover",
+   "hp": 2,
+   "locks": true,
+   "spreadEvery": 2,
+   "desc": "prende a peça (2 golpes) e avança a cada 2 jogadas sem limpar nenhuma"
+  }
+ },
+ "spells": {
+  "fire": [
+   {
+    "name": "Chama",
+    "min": 3,
+    "power": 14
+   },
+   {
+    "name": "Labareda",
+    "min": 4,
+    "power": 22
+   },
+   {
+    "name": "Inferno",
+    "min": 5,
+    "power": 34
+   }
+  ],
+  "ice": [
+   {
+    "name": "Geada",
+    "min": 3,
+    "power": 14
+   },
+   {
+    "name": "Nevasca",
+    "min": 4,
+    "power": 22
+   },
+   {
+    "name": "Glaciar",
+    "min": 5,
+    "power": 34
+   }
+  ],
+  "bolt": [
+   {
+    "name": "Faísca",
+    "min": 3,
+    "power": 14
+   },
+   {
+    "name": "Relâmpago",
+    "min": 4,
+    "power": 22
+   },
+   {
+    "name": "Tempestade",
+    "min": 5,
+    "power": 34
+   }
+  ],
+  "sword": [
+   {
+    "name": "Golpe",
+    "min": 3,
+    "power": 11
+   },
+   {
+    "name": "Corte Duplo",
+    "min": 4,
+    "power": 18
+   },
+   {
+    "name": "Lâmina Arcana",
+    "min": 5,
+    "power": 28
+   }
+  ],
+  "heal": [
+   {
+    "name": "Alento",
+    "min": 3,
+    "power": 2
+   },
+   {
+    "name": "Fôlego",
+    "min": 4,
+    "power": 3
+   },
+   {
+    "name": "Renovação",
+    "min": 5,
+    "power": 4
+   }
+  ]
+ },
+ "specials": {
+  "line_h": {
+   "name": "Runa Horizontal",
+   "desc": "limpa a linha inteira"
+  },
+  "line_v": {
+   "name": "Runa Vertical",
+   "desc": "limpa a coluna inteira"
+  },
+  "bomb": {
+   "name": "Bomba Rúnica",
+   "desc": "limpa 3×3"
+  },
+  "prism": {
+   "name": "Estrela Arcana",
+   "desc": "troque com uma peça: limpa todas daquela cor"
+  },
+  "cross": {
+   "name": "Cruz Rúnica",
+   "desc": "Runa + Runa: linha e coluna"
+  },
+  "bigcross": {
+   "name": "Grande Cruz",
+   "desc": "Runa + Bomba: 3 linhas e 3 colunas"
+  },
+  "bigbomb": {
+   "name": "Mega Bomba",
+   "desc": "Bomba + Bomba: limpa 5×5"
+  },
+  "nova": {
+   "name": "Supernova",
+   "desc": "Estrela + Estrela: limpa o tabuleiro"
+  }
+ },
+ "cosmetics": {
+  "slots": [
+   {
+    "id": "robe",
+    "name": "Manto"
+   },
+   {
+    "id": "aura",
+    "name": "Aura"
+   },
+   {
+    "id": "trail",
+    "name": "Rastro das magias"
+   }
+  ],
+  "items": [
+   {
+    "id": "robe_blue",
+    "slot": "robe",
+    "name": "Azul Arcano",
+    "price": 0,
+    "hue": 0,
+    "art": null
+   },
+   {
+    "id": "robe_red",
+    "slot": "robe",
+    "name": "Carmesim",
+    "price": 240,
+    "hue": 140,
+    "art": null
+   },
+   {
+    "id": "robe_green",
+    "slot": "robe",
+    "name": "Druida",
+    "price": 600,
+    "hue": -95,
+    "art": null
+   },
+   {
+    "id": "robe_purple",
+    "slot": "robe",
+    "name": "Místico",
+    "price": 1200,
+    "hue": 45,
+    "art": null
+   },
+   {
+    "id": "robe_gold",
+    "slot": "robe",
+    "name": "Arquimago",
+    "price": 2000,
+    "hue": 185,
+    "art": null
+   },
+   {
+    "id": "aura_none",
+    "slot": "aura",
+    "name": "Nenhuma",
+    "price": 0,
+    "color": null
+   },
+   {
+    "id": "aura_frost",
+    "slot": "aura",
+    "name": "Brilho Gélido",
+    "price": 400,
+    "color": "#6fe0ff"
+   },
+   {
+    "id": "aura_flame",
+    "slot": "aura",
+    "name": "Chama Viva",
+    "price": 800,
+    "color": "#ff7a2f"
+   },
+   {
+    "id": "aura_shadow",
+    "slot": "aura",
+    "name": "Sombra",
+    "price": 1400,
+    "color": "#b14dff"
+   },
+   {
+    "id": "aura_gold",
+    "slot": "aura",
+    "name": "Ouro Rúnico",
+    "price": 2400,
+    "color": "#ffd75a"
+   },
+   {
+    "id": "trail_none",
+    "slot": "trail",
+    "name": "Padrão",
+    "price": 0,
+    "color": null
+   },
+   {
+    "id": "trail_spark",
+    "slot": "trail",
+    "name": "Faíscas",
+    "price": 480,
+    "color": "#fff3a0"
+   },
+   {
+    "id": "trail_star",
+    "slot": "trail",
+    "name": "Poeira Estelar",
+    "price": 1600,
+    "color": "#c9a8ff"
+   }
+  ],
+  "defaults": {
+   "robe": "robe_blue",
+   "aura": "aura_none",
+   "trail": "trail_none"
+  }
+ },
+ "missions": {
+  "perDay": 3,
+  "allDoneBonus": {
+   "gold": 100
+  },
+  "pool": [
+   {
+    "id": "m_win_3",
+    "type": "win_stages",
+    "params": {
+     "count": 3
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_win_5",
+    "type": "win_stages",
+    "params": {
+     "count": 5
+    },
+    "reward": {
+     "gold": 100
+    }
+   },
+   {
+    "id": "m_3stars_2",
+    "type": "win_3stars",
+    "params": {
+     "count": 2
+    },
+    "reward": {
+     "gold": 90
+    }
+   },
+   {
+    "id": "m_hard_1",
+    "type": "win_hard",
+    "params": {
+     "count": 1
+    },
+    "reward": {
+     "gold": 80,
+     "booster": "level_up",
+     "n": 1
+    },
+    "minChapter": 2
+   },
+   {
+    "id": "m_noboost_2",
+    "type": "win_no_booster",
+    "params": {
+     "count": 2
+    },
+    "reward": {
+     "gold": 70
+    }
+   },
+   {
+    "id": "m_score_15k",
+    "type": "score",
+    "params": {
+     "min": 15000
+    },
+    "reward": {
+     "gold": 80
+    }
+   },
+   {
+    "id": "m_score_30k",
+    "type": "score",
+    "params": {
+     "min": 30000
+    },
+    "reward": {
+     "gold": 120
+    },
+    "minChapter": 4
+   },
+   {
+    "id": "m_kill_25",
+    "type": "defeat_any",
+    "params": {
+     "count": 25
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_kill_50",
+    "type": "defeat_any",
+    "params": {
+     "count": 50
+    },
+    "reward": {
+     "gold": 110
+    }
+   },
+   {
+    "id": "m_weak_fire",
+    "type": "weakness_hits",
+    "params": {
+     "element": "fire",
+     "count": 12
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_weak_ice",
+    "type": "weakness_hits",
+    "params": {
+     "element": "ice",
+     "count": 12
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_weak_bolt",
+    "type": "weakness_hits",
+    "params": {
+     "element": "bolt",
+     "count": 12
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_prism_3",
+    "type": "use_special",
+    "params": {
+     "special": "prism",
+     "count": 3
+    },
+    "reward": {
+     "gold": 90
+    }
+   },
+   {
+    "id": "m_bomb_5",
+    "type": "use_special",
+    "params": {
+     "special": "bomb",
+     "count": 5
+    },
+    "reward": {
+     "gold": 70
+    }
+   },
+   {
+    "id": "m_rune_8",
+    "type": "use_special",
+    "params": {
+     "special": "line",
+     "count": 8
+    },
+    "reward": {
+     "gold": 70
+    }
+   },
+   {
+    "id": "m_combo_6",
+    "type": "combo",
+    "params": {
+     "min": 6
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "m_combo_10",
+    "type": "combo",
+    "params": {
+     "min": 10
+    },
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "m_obst_20",
+    "type": "break_obstacles",
+    "params": {
+     "count": 20
+    },
+    "reward": {
+     "gold": 70
+    }
+   },
+   {
+    "id": "m_relic_4",
+    "type": "collect_relics",
+    "params": {
+     "count": 4
+    },
+    "reward": {
+     "gold": 80
+    }
+   },
+   {
+    "id": "m_heal_10",
+    "type": "heal_turns",
+    "params": {
+     "count": 10
+    },
+    "reward": {
+     "gold": 60
+    }
+   },
+   {
+    "id": "f_boss_golem_ancient",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "golem_ancient",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 1,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_ent_elder",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "ent_elder",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 2,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_bone_king",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "bone_king",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 3,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_orc_warlord",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "orc_warlord",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 4,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_red_dragon",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "red_dragon",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 5,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_count_vampire",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "count_vampire",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 6,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_minotaur_king",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "minotaur_king",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 7,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_iron_colossus",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "iron_colossus",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 8,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_hydra",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "hydra",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 9,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_sphinx",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "sphinx",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 10,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_boss_kraken",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "kraken",
+     "count": 1
+    },
+    "featured": true,
+    "minChapter": 11,
+    "reward": {
+     "gold": 150,
+     "booster": "hammer",
+     "n": 2
+    }
+   },
+   {
+    "id": "f_hunt_goblin",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "goblin",
+     "count": 8
+    },
+    "featured": true,
+    "minChapter": 1,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_wolf",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "wolf",
+     "count": 8
+    },
+    "featured": true,
+    "minChapter": 2,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_skeleton",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "skeleton",
+     "count": 8
+    },
+    "featured": true,
+    "minChapter": 3,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_bandit",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "bandit",
+     "count": 8
+    },
+    "featured": true,
+    "minChapter": 4,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_dragon",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "dragon",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 5,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_vampire_male",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "vampire_male",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 6,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_minotaur",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "minotaur",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 7,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_automaton",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "automaton",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 8,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_lizardman",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "lizardman",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 9,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_mummy",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "mummy",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 10,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_hunt_giant_crab",
+    "type": "defeat_enemy",
+    "params": {
+     "enemy": "giant_crab",
+     "count": 6
+    },
+    "featured": true,
+    "minChapter": 11,
+    "reward": {
+     "gold": 120,
+     "booster": "cross_bomb",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_1-8",
+    "type": "win_stage",
+    "params": {
+     "stage": "1-8",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 1,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_2-7",
+    "type": "win_stage",
+    "params": {
+     "stage": "2-7",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 2,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_3-8",
+    "type": "win_stage",
+    "params": {
+     "stage": "3-8",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 3,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_4-6",
+    "type": "win_stage",
+    "params": {
+     "stage": "4-6",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 4,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_5-7",
+    "type": "win_stage",
+    "params": {
+     "stage": "5-7",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 5,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_6-8",
+    "type": "win_stage",
+    "params": {
+     "stage": "6-8",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 6,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_7-6",
+    "type": "win_stage",
+    "params": {
+     "stage": "7-6",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 7,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_8-7",
+    "type": "win_stage",
+    "params": {
+     "stage": "8-7",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 8,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_9-8",
+    "type": "win_stage",
+    "params": {
+     "stage": "9-8",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 9,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_10-7",
+    "type": "win_stage",
+    "params": {
+     "stage": "10-7",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 10,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_stage_11-6",
+    "type": "win_stage",
+    "params": {
+     "stage": "11-6",
+     "stars": 3
+    },
+    "featured": true,
+    "minChapter": 11,
+    "reward": {
+     "gold": 150,
+     "booster": "level_up",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_cave",
+    "type": "win_world",
+    "params": {
+     "world": "cave",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 1,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_forest",
+    "type": "win_world",
+    "params": {
+     "world": "forest",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 2,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_crypt",
+    "type": "win_world",
+    "params": {
+     "world": "crypt",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 3,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_road",
+    "type": "win_world",
+    "params": {
+     "world": "road",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 4,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_volcano",
+    "type": "win_world",
+    "params": {
+     "world": "volcano",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 5,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_castle",
+    "type": "win_world",
+    "params": {
+     "world": "castle",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 6,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_peak",
+    "type": "win_world",
+    "params": {
+     "world": "peak",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 7,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_workshop",
+    "type": "win_world",
+    "params": {
+     "world": "workshop",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 8,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_swamp",
+    "type": "win_world",
+    "params": {
+     "world": "swamp",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 9,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_desert",
+    "type": "win_world",
+    "params": {
+     "world": "desert",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 10,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   },
+   {
+    "id": "f_world_coast",
+    "type": "win_world",
+    "params": {
+     "world": "coast",
+     "count": 3
+    },
+    "featured": true,
+    "minChapter": 11,
+    "reward": {
+     "gold": 130,
+     "booster": "emergency_heal",
+     "n": 1
+    }
+   }
+  ],
+  "login": [
+   {
+    "gold": 50
+   },
+   {
+    "gold": 75
+   },
+   {
+    "booster": "hammer",
+    "n": 1
+   },
+   {
+    "gold": 100
+   },
+   {
+    "booster": "cross_bomb",
+    "n": 1
+   },
+   {
+    "gold": 150
+   },
+   {
+    "gold": 200,
+    "booster": "level_up",
+    "n": 1
+   }
+  ]
+ },
+ "starScores": {
+  "0-1": [
+   1300,
+   2100
+  ],
+  "0-2": [
+   1700,
+   2600
+  ],
+  "0-3": [
+   2000,
+   2700
+  ],
+  "0-4": [
+   2600,
+   3400
+  ],
+  "0-5": [
+   4100,
+   5400
+  ],
+  "1-1": [
+   2000,
+   2900
+  ],
+  "1-2": [
+   2800,
+   3700
+  ],
+  "1-3": [
+   2200,
+   2900
+  ],
+  "1-4": [
+   4100,
+   5600
+  ],
+  "1-5": [
+   6600,
+   8100
+  ],
+  "1-6": [
+   3000,
+   4300
+  ],
+  "1-7": [
+   6800,
+   8300
+  ],
+  "1-8": [
+   3800,
+   5100
+  ],
+  "1-9": [
+   6000,
+   7400
+  ],
+  "1-10": [
+   8100,
+   9600
+  ],
+  "2-1": [
+   2600,
+   3600
+  ],
+  "2-2": [
+   2400,
+   3600
+  ],
+  "2-3": [
+   3800,
+   5100
+  ],
+  "2-4": [
+   5700,
+   7100
+  ],
+  "2-5": [
+   7000,
+   8400
+  ],
+  "2-6": [
+   2700,
+   3900
+  ],
+  "2-7": [
+   6300,
+   7600
+  ],
+  "2-8": [
+   4500,
+   5800
+  ],
+  "2-9": [
+   6500,
+   7800
+  ],
+  "2-10": [
+   8900,
+   10500
+  ],
+  "3-1": [
+   2500,
+   3400
+  ],
+  "3-2": [
+   2400,
+   3600
+  ],
+  "3-3": [
+   3800,
+   4900
+  ],
+  "3-4": [
+   6300,
+   7800
+  ],
+  "3-5": [
+   7300,
+   8700
+  ],
+  "3-6": [
+   2600,
+   3800
+  ],
+  "3-7": [
+   6100,
+   7400
+  ],
+  "3-8": [
+   3700,
+   5100
+  ],
+  "3-9": [
+   6400,
+   7600
+  ],
+  "3-10": [
+   9300,
+   11000
+  ],
+  "4-1": [
+   2400,
+   3200
+  ],
+  "4-2": [
+   2800,
+   3900
+  ],
+  "4-3": [
+   5100,
+   6600
+  ],
+  "4-4": [
+   4000,
+   5600
+  ],
+  "4-5": [
+   7600,
+   9100
+  ],
+  "4-6": [
+   3100,
+   4400
+  ],
+  "4-7": [
+   6600,
+   8000
+  ],
+  "4-8": [
+   4100,
+   5200
+  ],
+  "4-9": [
+   7200,
+   8300
+  ],
+  "4-10": [
+   9100,
+   10500
+  ],
+  "5-1": [
+   2500,
+   3800
+  ],
+  "5-2": [
+   2900,
+   4100
+  ],
+  "5-3": [
+   13000,
+   15000
+  ],
+  "5-4": [
+   3200,
+   4700
+  ],
+  "5-5": [
+   8600,
+   10500
+  ],
+  "5-6": [
+   3600,
+   4700
+  ],
+  "5-7": [
+   6900,
+   8700
+  ],
+  "5-8": [
+   4900,
+   6200
+  ],
+  "5-9": [
+   6600,
+   7800
+  ],
+  "5-10": [
+   11000,
+   12500
+  ],
+  "6-1": [
+   2800,
+   4000
+  ],
+  "6-2": [
+   2700,
+   4100
+  ],
+  "6-3": [
+   5000,
+   6200
+  ],
+  "6-4": [
+   3600,
+   4900
+  ],
+  "6-5": [
+   7900,
+   9300
+  ],
+  "6-6": [
+   3100,
+   4300
+  ],
+  "6-7": [
+   7300,
+   9000
+  ],
+  "6-8": [
+   4300,
+   5700
+  ],
+  "6-9": [
+   6000,
+   7300
+  ],
+  "6-10": [
+   10000,
+   12000
+  ],
+  "7-1": [
+   2900,
+   4200
+  ],
+  "7-2": [
+   2500,
+   3800
+  ],
+  "7-3": [
+   6600,
+   8200
+  ],
+  "7-4": [
+   3100,
+   4500
+  ],
+  "7-5": [
+   8400,
+   10000
+  ],
+  "7-6": [
+   3200,
+   4200
+  ],
+  "7-7": [
+   7000,
+   8500
+  ],
+  "7-8": [
+   7800,
+   9500
+  ],
+  "7-9": [
+   7500,
+   8800
+  ],
+  "7-10": [
+   11500,
+   13500
+  ],
+  "8-1": [
+   2700,
+   3900
+  ],
+  "8-2": [
+   2600,
+   3800
+  ],
+  "8-3": [
+   6200,
+   7900
+  ],
+  "8-4": [
+   2900,
+   4200
+  ],
+  "8-5": [
+   7500,
+   9000
+  ],
+  "8-6": [
+   3200,
+   4500
+  ],
+  "8-7": [
+   6300,
+   7800
+  ],
+  "8-8": [
+   3400,
+   4900
+  ],
+  "8-9": [
+   6600,
+   8000
+  ],
+  "8-10": [
+   11500,
+   13000
+  ],
+  "9-1": [
+   2600,
+   3700
+  ],
+  "9-2": [
+   2800,
+   4000
+  ],
+  "9-3": [
+   2900,
+   4000
+  ],
+  "9-4": [
+   5100,
+   6400
+  ],
+  "9-5": [
+   9600,
+   11500
+  ],
+  "9-6": [
+   3000,
+   4300
+  ],
+  "9-7": [
+   7300,
+   9000
+  ],
+  "9-8": [
+   4800,
+   6200
+  ],
+  "9-9": [
+   6500,
+   7900
+  ],
+  "9-10": [
+   12500,
+   14500
+  ],
+  "10-1": [
+   2800,
+   4100
+  ],
+  "10-2": [
+   2500,
+   3600
+  ],
+  "10-3": [
+   8300,
+   10500
+  ],
+  "10-4": [
+   4900,
+   6100
+  ],
+  "10-5": [
+   9200,
+   11000
+  ],
+  "10-6": [
+   3100,
+   4300
+  ],
+  "10-7": [
+   7400,
+   9100
+  ],
+  "10-8": [
+   4000,
+   5400
+  ],
+  "10-9": [
+   6900,
+   8200
+  ],
+  "10-10": [
+   12500,
+   14500
+  ],
+  "11-1": [
+   3000,
+   4300
+  ],
+  "11-2": [
+   2600,
+   3900
+  ],
+  "11-3": [
+   9000,
+   11500
+  ],
+  "11-4": [
+   4600,
+   6000
+  ],
+  "11-5": [
+   9300,
+   11000
+  ],
+  "11-6": [
+   3100,
+   4500
+  ],
+  "11-7": [
+   6900,
+   8600
+  ],
+  "11-8": [
+   4900,
+   6200
+  ],
+  "11-9": [
+   7000,
+   8300
+  ],
+  "11-10": [
+   14500,
+   16500
+  ],
+  "12-1": [
+   2100,
+   3100
+  ],
+  "12-2": [
+   3500,
+   4400
+  ],
+  "12-3": [
+   2500,
+   3300
+  ],
+  "12-4": [
+   4400,
+   5900
+  ],
+  "12-5": [
+   8300,
+   9900
+  ],
+  "12-6": [
+   3700,
+   5000
+  ],
+  "12-7": [
+   8400,
+   10000
+  ],
+  "12-8": [
+   4400,
+   5600
+  ],
+  "12-9": [
+   7800,
+   9300
+  ],
+  "12-10": [
+   11000,
+   12500
+  ],
+  "13-1": [
+   3200,
+   4100
+  ],
+  "13-2": [
+   2900,
+   4200
+  ],
+  "13-3": [
+   4800,
+   5900
+  ],
+  "13-4": [
+   6700,
+   8200
+  ],
+  "13-5": [
+   8400,
+   9700
+  ],
+  "13-6": [
+   3400,
+   4800
+  ],
+  "13-7": [
+   7500,
+   9000
+  ],
+  "13-8": [
+   5500,
+   6800
+  ],
+  "13-9": [
+   9300,
+   11000
+  ],
+  "13-10": [
+   11500,
+   13000
+  ],
+  "14-1": [
+   3000,
+   4000
+  ],
+  "14-2": [
+   3100,
+   4400
+  ],
+  "14-3": [
+   6000,
+   7300
+  ],
+  "14-4": [
+   5700,
+   6900
+  ],
+  "14-5": [
+   9100,
+   10500
+  ],
+  "14-6": [
+   3100,
+   4300
+  ],
+  "14-7": [
+   6700,
+   8500
+  ],
+  "14-8": [
+   4300,
+   5500
+  ],
+  "14-9": [
+   8600,
+   9900
+  ],
+  "14-10": [
+   12000,
+   14000
+  ],
+  "15-1": [
+   2700,
+   3500
+  ],
+  "15-2": [
+   3400,
+   4700
+  ],
+  "15-3": [
+   6200,
+   7300
+  ],
+  "15-4": [
+   4600,
+   6100
+  ],
+  "15-5": [
+   9500,
+   11000
+  ],
+  "15-6": [
+   4000,
+   5400
+  ],
+  "15-7": [
+   7200,
+   8900
+  ],
+  "15-8": [
+   4300,
+   5500
+  ],
+  "15-9": [
+   10500,
+   12500
+  ],
+  "15-10": [
+   12000,
+   14000
+  ],
+  "16-1": [
+   3400,
+   4600
+  ],
+  "16-2": [
+   3500,
+   4900
+  ],
+  "16-3": [
+   8900,
+   11500
+  ],
+  "16-4": [
+   4000,
+   5300
+  ],
+  "16-5": [
+   12000,
+   14000
+  ],
+  "16-6": [
+   4400,
+   5500
+  ],
+  "16-7": [
+   9400,
+   11000
+  ],
+  "16-8": [
+   5700,
+   7200
+  ],
+  "16-9": [
+   8000,
+   9300
+  ],
+  "16-10": [
+   14500,
+   17000
+  ],
+  "17-1": [
+   3600,
+   4900
+  ],
+  "17-2": [
+   3100,
+   4600
+  ],
+  "17-3": [
+   5800,
+   7100
+  ],
+  "17-4": [
+   4100,
+   5200
+  ],
+  "17-5": [
+   10000,
+   12000
+  ],
+  "17-6": [
+   3900,
+   5200
+  ],
+  "17-7": [
+   8400,
+   10000
+  ],
+  "17-8": [
+   4400,
+   5700
+  ],
+  "17-9": [
+   7700,
+   8900
+  ],
+  "17-10": [
+   12500,
+   14500
+  ],
+  "18-1": [
+   3300,
+   4500
+  ],
+  "18-2": [
+   3100,
+   4300
+  ],
+  "18-3": [
+   9600,
+   11000
+  ],
+  "18-4": [
+   4000,
+   5500
+  ],
+  "18-5": [
+   11000,
+   13500
+  ],
+  "18-6": [
+   3900,
+   5200
+  ],
+  "18-7": [
+   7700,
+   9500
+  ],
+  "18-8": [
+   6700,
+   8300
+  ],
+  "18-9": [
+   11500,
+   13000
+  ],
+  "18-10": [
+   15000,
+   17500
+  ],
+  "19-1": [
+   3000,
+   4200
+  ],
+  "19-2": [
+   3600,
+   5200
+  ],
+  "19-3": [
+   7300,
+   8600
+  ],
+  "19-4": [
+   3500,
+   4700
+  ],
+  "19-5": [
+   11000,
+   12500
+  ],
+  "19-6": [
+   3900,
+   5200
+  ],
+  "19-7": [
+   6500,
+   8000
+  ],
+  "19-8": [
+   4300,
+   5700
+  ],
+  "19-9": [
+   8800,
+   10000
+  ],
+  "19-10": [
+   14000,
+   16000
+  ],
+  "20-1": [
+   3600,
+   5100
+  ],
+  "20-2": [
+   3600,
+   4800
+  ],
+  "20-3": [
+   3900,
+   5200
+  ],
+  "20-4": [
+   6100,
+   7500
+  ],
+  "20-5": [
+   12000,
+   14000
+  ],
+  "20-6": [
+   3500,
+   4900
+  ],
+  "20-7": [
+   8400,
+   10000
+  ],
+  "20-8": [
+   5500,
+   7100
+  ],
+  "20-9": [
+   9300,
+   10500
+  ],
+  "20-10": [
+   16500,
+   19000
+  ],
+  "21-1": [
+   3100,
+   4400
+  ],
+  "21-2": [
+   3100,
+   4200
+  ],
+  "21-3": [
+   5700,
+   7300
+  ],
+  "21-4": [
+   6200,
+   7700
+  ],
+  "21-5": [
+   12000,
+   14000
+  ],
+  "21-6": [
+   3600,
+   4700
+  ],
+  "21-7": [
+   8700,
+   10500
+  ],
+  "21-8": [
+   4700,
+   5800
+  ],
+  "21-9": [
+   8900,
+   10500
+  ],
+  "21-10": [
+   16000,
+   18500
+  ],
+  "22-1": [
+   3800,
+   5300
+  ],
+  "22-2": [
+   3200,
+   4600
+  ],
+  "22-3": [
+   10000,
+   12500
+  ],
+  "22-4": [
+   5800,
+   7300
+  ],
+  "22-5": [
+   12500,
+   15000
+  ],
+  "22-6": [
+   3900,
+   5400
+  ],
+  "22-7": [
+   7900,
+   9500
+  ],
+  "22-8": [
+   6400,
+   7700
+  ],
+  "22-9": [
+   9500,
+   11000
+  ],
+  "22-10": [
+   18000,
+   20500
+  ]
+ },
+ "boards": {
+  "pequeno": {
+   "rows": 6,
+   "cols": 6
+  },
+  "grande": {
+   "rows": 8,
+   "cols": 8
+  },
+  "largo": {
+   "rows": 7,
+   "cols": 8
+  },
+  "estrada": {
+   "rows": 6,
+   "cols": 8
+  },
+  "corredor": {
+   "rows": 8,
+   "cols": 6
+  },
+  "diamante": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "..####..",
+    ".######.",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    "..####.."
+   ]
+  },
+  "estalactites": {
+   "rows": 7,
+   "cols": 7,
+   "mask": [
+    "#.#.#.#",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  "clareira": {
+   "rows": 8,
+   "cols": 7,
+   "mask": [
+    "#######",
+    "#######",
+    "#######",
+    "##...##",
+    "##...##",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  "bosque": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "########",
+    "#.####.#",
+    "########",
+    "####.###",
+    "###.####",
+    "########",
+    "#.####.#",
+    "########"
+   ]
+  },
+  "cruz": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "..####..",
+    "..####..",
+    "########",
+    "########",
+    "########",
+    "########",
+    "..####..",
+    "..####.."
+   ]
+  },
+  "catacumba": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "########",
+    "#..##..#",
+    "########",
+    "########",
+    "########",
+    "########",
+    "#..##..#",
+    "########"
+   ]
+  },
+  "ponte": {
+   "rows": 7,
+   "cols": 8,
+   "mask": [
+    "########",
+    "########",
+    "########",
+    "##....##",
+    "########",
+    "########",
+    "########"
+   ]
+  },
+  "cratera": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "########",
+    "########",
+    "########",
+    "###..###",
+    "###..###",
+    "########",
+    "########",
+    "########"
+   ]
+  },
+  "ampulheta": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "########",
+    ".######.",
+    "..####..",
+    "..####..",
+    "..####..",
+    "..####..",
+    ".######.",
+    "########"
+   ]
+  },
+  "ameias": {
+   "rows": 8,
+   "cols": 7,
+   "mask": [
+    "#.#.#.#",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  "torres": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "###..###",
+    "###..###",
+    "###..###",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########"
+   ]
+  },
+  "cantos": {
+   "rows": 7,
+   "cols": 7,
+   "mask": [
+    ".#####.",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    ".#####."
+   ]
+  },
+  "pico": {
+   "rows": 8,
+   "cols": 7,
+   "mask": [
+    "...#...",
+    "..###..",
+    ".#####.",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  "escada": {
+   "rows": 7,
+   "cols": 7,
+   "mask": [
+    "####...",
+    "####...",
+    "#####..",
+    "######.",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  "engrenagem": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    ".##..##.",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    "########",
+    "########",
+    ".##..##."
+   ]
+  },
+  "pocas": {
+   "rows": 8,
+   "cols": 8,
+   "mask": [
+    "########",
+    "##.#####",
+    "########",
+    "#####.##",
+    "########",
+    "#.######",
+    "######.#",
+    "########"
+   ]
+  },
+  "piramide": {
+   "rows": 7,
+   "cols": 8,
+   "mask": [
+    "...##...",
+    "..####..",
+    ".######.",
+    "########",
+    "########",
+    "########",
+    "########"
+   ]
+  },
+  "ilhas": {
+   "rows": 7,
+   "cols": 8,
+   "mask": [
+    "###..###",
+    "###..###",
+    "########",
+    "########",
+    "###..###",
+    "###..###",
+    "########"
+   ]
+  }
+ },
+ "generatedAt": "2026-12-28T18:19:54.019Z"
+}
